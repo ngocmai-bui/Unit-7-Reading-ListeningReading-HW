@@ -1,0 +1,1422 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IELTS Homework · Unit 7 · Book Fair & Graphic Novels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6fb;--card:#fff;--ink:#1b2232;--muted:#5d6879;--line:#e3e7ef;
+  --brand:#4153d1;--brand-2:#6a5ae0;--brand-soft:#eef0fd;
+  --teal:#0e9384;--teal-soft:#e4f5f2;--amber:#d98a00;--amber-soft:#fdf4e1;
+  --ok:#23884a;--ok-soft:#e6f5ec;--bad:#cf3d3d;--bad-soft:#fdeceb;
+  --r:16px;--shadow:0 1px 2px rgba(16,24,40,.04),0 6px 20px rgba(16,24,40,.06);
+  --ipa:"Noto Sans","Charis SIL","Doulos SIL","Segoe UI","Lucida Sans Unicode","Arial Unicode MS",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px;scroll-padding-bottom:90px}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--brand)}
+h1,h2,h3,h4{line-height:1.25;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* ---------- header ---------- */
+.top{background:linear-gradient(120deg,#3443b8 0%,#5b4fd6 55%,#7a5be0 100%);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-top:22px;padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:14px;flex:1;min-width:260px}
+.logo{width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.16);display:grid;place-items:center;font-weight:700;font-size:18px;letter-spacing:.5px;border:1px solid rgba(255,255,255,.25)}
+.brand h1{font-size:21px;font-weight:700}
+.brand p{margin:2px 0 0;opacity:.82;font-size:14px}
+.cand{display:flex;flex-direction:column;gap:4px;font-size:12px;opacity:.95}
+.cand input{width:230px;padding:9px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;outline:none}
+.cand input::placeholder{color:rgba(255,255,255,.7)}
+.cand input:focus{background:rgba(255,255,255,.2);border-color:#fff}
+.prog{display:flex;flex-direction:column;gap:6px;min-width:170px;font-size:12px}
+.bar{height:8px;border-radius:99px;background:rgba(255,255,255,.22);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#7ff0d8;border-radius:99px;transition:width .3s}
+
+.tabs{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tab{border:0;background:none;padding:14px 14px 12px;font-weight:600;font-size:15px;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.tab:hover{color:var(--ink)}
+.tab.on{color:var(--brand);border-bottom-color:var(--brand)}
+.tab .dot{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.tab .dot.done{background:var(--ok)}
+
+.teacher{background:var(--amber-soft);color:#7a4d00;border-bottom:1px solid #f3dfb0;font-size:14px;padding:8px 0;text-align:center}
+
+main{padding:26px 0 120px}
+.panel{display:none}
+.panel.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);border:1px solid var(--line);padding:24px;margin-bottom:20px}
+.card h2{font-size:22px;margin-bottom:6px}
+.card h3{font-size:18px;margin-bottom:6px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--brand);background:var(--brand-soft);padding:3px 10px;border-radius:99px;margin-bottom:10px}
+.task{color:var(--muted);margin:4px 0 14px}
+.task b{color:var(--ink)}
+.hint{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:10px;padding:12px 16px;margin:14px 0;font-size:15px}
+.hint b{color:#0a6c61}
+.muted{color:var(--muted)}
+
+/* ---------- gaps / inputs ---------- */
+.gap{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;margin:2px 0;flex-wrap:wrap}
+.qn{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 6px;border-radius:8px;background:var(--brand);color:#fff;font-size:13px;font-weight:700}
+.gap input,.gap select{border:1.5px solid #cfd5e2;border-radius:10px;padding:6px 10px;background:#fbfcff;min-width:140px;outline:none;transition:border-color .15s,box-shadow .15s}
+.gap select{min-width:74px;cursor:pointer}
+.gap input:focus,.gap select:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(65,83,209,.15);background:#fff}
+.gap.sm input{min-width:110px;width:130px}
+.gap .wl{font-size:12px;color:var(--bad);display:none}
+.gap.over .wl{display:inline}
+.gap.over input{border-color:var(--amber)}
+.fb{font-size:13px;font-weight:600;padding:2px 8px;border-radius:8px}
+.is-ok .fb{background:var(--ok-soft);color:var(--ok)}
+.is-bad .fb,.is-key .fb{background:var(--bad-soft);color:var(--bad)}
+.is-key .fb{background:var(--amber-soft);color:#8a5600}
+.is-ok input,.is-ok select{border-color:var(--ok);background:var(--ok-soft)}
+.is-bad input,.is-bad select{border-color:var(--bad);background:var(--bad-soft)}
+input:disabled,select:disabled{opacity:1;cursor:default;color:var(--ink)}
+
+.choice{display:inline-flex;gap:4px;align-items:center;vertical-align:middle;flex-wrap:wrap}
+.pill{position:relative;cursor:pointer}
+.pill input{position:absolute;opacity:0;pointer-events:none}
+.pill span{display:inline-block;padding:4px 12px;border-radius:99px;border:1.5px solid #cfd5e2;background:#fbfcff;font-weight:500;transition:all .15s}
+.pill input:checked+span{background:var(--brand);border-color:var(--brand);color:#fff}
+.pill input:focus-visible+span{box-shadow:0 0 0 3px rgba(65,83,209,.25)}
+.choice.is-ok .pill input:checked+span{background:var(--ok);border-color:var(--ok)}
+.choice.is-bad .pill input:checked+span{background:var(--bad);border-color:var(--bad)}
+
+/* list of numbered sentences */
+.qlist{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+.qlist li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:12px;background:#fafbfe;border:1px solid var(--line)}
+.qlist li .num{flex:none;font-weight:700;color:var(--brand);min-width:20px}
+.qlist li.example{background:#fff;border-style:dashed}
+.qlist li.example .ex-ans{font-weight:600;color:var(--teal);border-bottom:2px solid var(--teal)}
+.scr{font-family:var(--ipa);font-weight:700;letter-spacing:1px;color:var(--brand-2);background:var(--brand-soft);padding:1px 8px;border-radius:6px}
+
+/* pre-listening grid */
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px 16px;background:#fafbfe;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 16px;list-style:none}
+.legend b{color:var(--brand)}
+.pregrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.pregrid .row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:#fafbfe}
+
+/* booking form */
+.sheet{max-width:640px;margin:16px auto 0;border:2px solid #1b2232;border-radius:6px;background:#fffdf7;padding:22px 26px;font-family:Georgia,"Times New Roman",serif}
+.sheet h4{font-size:20px;text-align:center}
+.sheet .sub{text-align:center;margin:2px 0 16px;font-style:italic;color:#555}
+.sheet .fr{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dotted #c9c2ad}
+.sheet .fr:last-child{border-bottom:0}
+.sheet .lab{min-width:130px;font-weight:700}
+.sheet .gap input{font-family:"Be Vietnam Pro",system-ui,sans-serif}
+
+/* audio */
+.player{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#f0f2fa;border-radius:14px;padding:12px 14px;margin:12px 0}
+.player .tl{font-weight:700;font-size:14px;color:var(--brand);min-width:72px}
+.player audio{flex:1;min-width:220px;height:40px}
+.player .ctl{display:flex;gap:6px;align-items:center}
+.btn-s{border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 10px;font-size:13px;font-weight:600;cursor:pointer}
+.btn-s:hover{border-color:var(--brand);color:var(--brand)}
+.player select{border:1px solid var(--line);border-radius:9px;padding:5px 6px;font-size:13px;background:#fff}
+.player .miss{width:100%;font-size:13px;color:#8a5600;background:var(--amber-soft);border-radius:8px;padding:6px 10px;display:none}
+.player.err .miss{display:block}
+
+/* MCQ */
+.mcq{padding:16px;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;background:#fafbfe}
+.mcq .stem{margin:0 0 10px;font-weight:600;display:flex;gap:10px;align-items:flex-start}
+.mcq label{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:10px;border:1.5px solid transparent;cursor:pointer;transition:background .15s}
+.mcq label:hover{background:#fff;border-color:var(--line)}
+.mcq input{margin-top:5px;accent-color:var(--brand)}
+.mcq .lt{font-weight:700;color:var(--brand);min-width:16px}
+.mcq label.correct{background:var(--ok-soft);border-color:var(--ok)}
+.mcq label.wrong{background:var(--bad-soft);border-color:var(--bad)}
+.mcq.is-key label.correct{background:var(--amber-soft);border-color:var(--amber)}
+
+/* submit */
+.submit-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:8px}
+.btn{border:0;border-radius:12px;padding:12px 22px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:transform .1s,box-shadow .15s,background .15s}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(65,83,209,.28)}
+.btn.primary:hover{background:#3445bf}
+.btn.ghost{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn:disabled{background:#c8cde0;box-shadow:none;cursor:default}
+.score{font-weight:700;font-size:16px;padding:8px 14px;border-radius:12px;background:var(--ok-soft);color:var(--ok);display:none}
+.score.show{display:inline-block}
+
+/* explanations */
+.expcard{display:none;border-top:4px solid var(--teal)}
+.expcard.show{display:block}
+.expgrp{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);margin:18px 0 8px}
+.explist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.explist li{display:flex;gap:12px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#fafbfe}
+.explist li.ok{border-left:4px solid var(--ok)}
+.explist li.bad{border-left:4px solid var(--bad)}
+.explist li.key{border-left:4px solid var(--amber)}
+.explist .qn{flex:none}
+.explist .ans-line{font-size:15px}
+.explist .ans-line b{color:var(--teal)}
+.explist .given{color:var(--muted);font-size:14px}
+.explist .exp{font-size:15px;color:#2e3647;margin-top:2px}
+.link-btn{border:0;background:none;color:var(--brand);font-weight:600;font-size:14px;padding:4px 0;cursor:pointer}
+.link-btn:hover{text-decoration:underline}
+
+/* ---------- vocabulary ---------- */
+.vtools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font-weight:600;font-size:14px;cursor:pointer;color:var(--muted)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.search{flex:1;min-width:200px;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.search input{border:0;outline:none;flex:1;background:none}
+.toggles{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:14px;color:var(--muted);margin-bottom:18px}
+.toggles label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.toggles input{accent-color:var(--brand)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.seg button{border:0;background:none;padding:5px 12px;font-size:13px;font-weight:600;cursor:pointer;color:var(--muted)}
+.seg button.on{background:var(--brand);color:#fff}
+.known-count{margin-left:auto;font-weight:600;color:var(--ok)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px 18px 14px;display:flex;flex-direction:column;gap:10px;position:relative;transition:border-color .2s}
+.vcard.known{border-color:#9fd9b5;background:linear-gradient(#fff,#fbfefc)}
+.vcard .vhead{display:flex;align-items:flex-start;gap:10px}
+.vcard .w{font-size:22px;font-weight:700}
+.vcard .pos{font-size:13px;color:var(--muted);font-style:italic}
+.vcard .src{position:absolute;top:14px;right:14px;font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:3px 8px;border-radius:99px}
+.src.L{background:#e8eefc;color:#3446b5}.src.R{background:var(--teal-soft);color:#0a6c61}.src.K{background:var(--amber-soft);color:#8a5600}
+.ipa{font-family:var(--ipa);font-size:17px;color:var(--brand-2)}
+.say{flex:none;width:38px;height:38px;border-radius:50%;border:0;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;cursor:pointer;transition:background .15s,transform .1s}
+.say:hover{background:var(--brand);color:#fff}
+.say.playing{background:var(--brand);color:#fff;animation:pulse 1s infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.say.sm{width:28px;height:28px}
+.say svg{width:18px;height:18px}
+.say.sm svg{width:14px;height:14px}
+.senses{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.senses li{border-left:3px solid var(--brand-soft);padding:2px 0 2px 12px}
+.senses .tag{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:var(--brand);background:var(--brand-soft);border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:1px}
+.senses .en{margin:0;font-size:15px}
+.senses .vi{margin:2px 0 0;font-size:15px;color:#0a6c61;font-weight:500}
+.senses .ex{margin:6px 0 0;font-size:15px;display:flex;gap:8px;align-items:flex-start;color:#3a4356}
+.senses .ex i{padding-top:3px}
+.senses .ex b{color:var(--ink)}
+.hide-vi .senses .vi{filter:blur(5px);cursor:pointer;user-select:none}
+.hide-vi .senses .vi.peek{filter:none}
+.fam{font-size:14px;color:var(--muted);background:#fafbfe;border-radius:10px;padding:8px 10px}
+.fam b{color:var(--ink)}
+.vfoot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:6px;border-top:1px solid var(--line);font-size:14px}
+.vfoot a{font-weight:600;text-decoration:none}
+.vfoot a:hover{text-decoration:underline}
+.vfoot label{display:flex;gap:6px;align-items:center;cursor:pointer;color:var(--muted)}
+.vfoot input{accent-color:var(--ok)}
+.empty{text-align:center;color:var(--muted);padding:40px}
+
+/* ---------- reading split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.split .pane{position:sticky;top:64px;max-height:calc(100vh - 160px);overflow:auto}
+.passage{font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.75}
+.passage h2{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:24px;margin-bottom:6px}
+.passage .standfirst{font-style:italic;color:var(--muted);margin:0 0 16px}
+.passage p{margin:0 0 14px}
+.pl{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;font-family:"Be Vietnam Pro",sans-serif;font-size:13px;font-weight:700;margin-right:8px;vertical-align:2px}
+.passage mark.hl{background:#ffe68a;border-radius:3px;padding:0 1px;cursor:pointer}
+.passage.show-ev .ev{background:linear-gradient(transparent 62%,rgba(14,147,132,.22) 62%)}
+.flash{animation:flash 2.4s ease}
+@keyframes flash{0%,60%{background:#ffd34d;box-shadow:0 0 0 4px #ffd34d;border-radius:4px}100%{background:transparent;box-shadow:none}}
+.ptools{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin-bottom:12px;font-family:"Be Vietnam Pro",sans-serif;flex-wrap:wrap}
+#hlBtn{position:absolute;z-index:40;display:none;background:var(--ink);color:#fff;border:0;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:600;cursor:pointer;box-shadow:var(--shadow)}
+
+.mtable{width:100%;border-collapse:separate;border-spacing:0;font-size:15px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.mtable th{background:var(--ink);color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+.mtable td{padding:12px;border-top:1px solid var(--line);vertical-align:top;background:#fff}
+.mtable td:first-child{font-weight:600;background:#fafbfe}
+.mrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;background:#fafbfe}
+.mrow .txt{display:flex;gap:10px;align-items:flex-start}
+
+/* ---------- transcript & key ---------- */
+.locked{position:relative;min-height:140px;display:grid;place-items:center;text-align:center;color:var(--muted);background:repeating-linear-gradient(45deg,#f7f8fc,#f7f8fc 10px,#f1f3f9 10px,#f1f3f9 20px);border-radius:12px;padding:28px}
+.locked b{color:var(--ink)}
+.tr h4{font-size:15px;color:var(--brand);margin:18px 0 8px;text-transform:uppercase;letter-spacing:.5px}
+.tr p{margin:0 0 10px;display:grid;grid-template-columns:86px 1fr;gap:10px}
+.tr .sp{font-weight:700;color:var(--muted);font-size:14px;padding-top:1px}
+.tr .tq{background:linear-gradient(transparent 58%,rgba(65,83,209,.18) 58%);border-radius:2px}
+.tr .qb{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 4px;border-radius:6px;background:var(--brand);color:#fff;font-size:11px;font-weight:700;margin-left:4px;vertical-align:2px}
+.keygrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.ktable{width:100%;border-collapse:collapse;font-size:15px}
+.ktable td{padding:6px 8px;border-bottom:1px solid var(--line)}
+.ktable td:first-child{width:72px;color:var(--muted);font-weight:600}
+.ktable tr.sub td{font-size:12px;font-weight:700;color:var(--brand);text-transform:uppercase;letter-spacing:.4px;padding-top:14px;border-bottom:0}
+
+/* ---------- footer bar ---------- */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .wrap{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.dock .sum{font-size:14px;color:var(--muted);flex:1}
+.dock .sum b{color:var(--ink)}
+.dock .sent{font-size:13px;color:var(--ok);font-weight:600}
+.dock .sent:empty{display:none}
+
+/* modal + toast */
+.modal{position:fixed;inset:0;background:rgba(15,20,35,.45);display:grid;place-items:center;z-index:60;padding:16px}
+.modal[hidden]{display:none}
+.mbox{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.mbox h3{margin-bottom:8px}
+.mbox .acts{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:all .25s;z-index:70;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%)}
+
+@media (max-width:900px){
+  .split{grid-template-columns:1fr}
+  .split .pane{position:static;max-height:none;overflow:visible}
+  .vgrid{grid-template-columns:1fr}
+  .card{padding:18px}
+  .tr p{grid-template-columns:1fr;gap:0}
+  .cand input{width:100%}
+  .cand{flex:1 1 100%}
+  .prog{flex:1 1 100%}
+  .brand h1{font-size:19px}
+  .dock .sum{flex:1 1 100%;font-size:13px}
+  .dock .btn{padding:9px 14px;font-size:14px;flex:1;justify-content:center}
+  .sheet{padding:16px}
+  .sheet .lab{min-width:auto}
+}
+@media print{.tabs,.dock,.top .prog{display:none}.panel{display:block!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">U7</div>
+      <div>
+        <h1>Book Fair & Graphic Novels</h1>
+        <p>IELTS Homework · Listening · Vocabulary · Reading</p>
+      </div>
+    </div>
+    <label class="cand">Họ và tên
+      <input id="cand" placeholder="Nhập tên của em" autocomplete="name">
+    </label>
+    <div class="prog">
+      <span>Tiến độ: <b id="progTxt">0/0</b> câu</span>
+      <div class="bar"><i id="progBar"></i></div>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap" role="tablist">
+    <button class="tab on" data-tab="vocab" role="tab">Từ vựng</button>
+    <button class="tab" data-tab="listening" role="tab"><span class="dot" data-dot="listening"></span>Listening</button>
+    <button class="tab" data-tab="practice" role="tab"><span class="dot" data-dot="practice"></span>Vocabulary practice</button>
+    <button class="tab" data-tab="reading" role="tab"><span class="dot" data-dot="reading"></span>Reading</button>
+    <button class="tab" data-tab="answers" role="tab">Transcript & Đáp án</button>
+  </div>
+</nav>
+<div class="teacher" id="teacherBanner" hidden>Chế độ giáo viên: tất cả đáp án và transcript đang hiển thị.</div>
+
+<main class="wrap">
+
+<!-- =============================== VOCABULARY LIST =============================== -->
+<section class="panel on" id="tab-vocab">
+  <div class="card">
+    <span class="eyebrow">Học trước khi làm bài</span>
+    <h2>Từ vựng quan trọng</h2>
+    <p class="task">Từ vựng trong bài <b>Listening</b> (Track 16–17), bài <b>Reading</b> (Graphic Novels) và phần <b>Key vocabulary</b>. Nhấn nút loa để nghe phát âm, nhấn vào tên từ điển Oxford để xem thêm. Đánh dấu <b>Đã thuộc</b> khi em nhớ từ.</p>
+    <div class="vtools">
+      <button class="chip on" data-filter="all">Tất cả</button>
+      <button class="chip" data-filter="L">Listening</button>
+      <button class="chip" data-filter="R">Reading</button>
+      <button class="chip" data-filter="K">Key vocabulary</button>
+      <label class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="vsearch" type="search" placeholder="Tìm từ, nghĩa tiếng Việt…">
+      </label>
+    </div>
+    <div class="toggles">
+      <label><input type="checkbox" id="hideVi"> Che nghĩa tiếng Việt (tự kiểm tra)</label>
+      <span>Giọng đọc: <span class="seg" id="accentSeg"><button class="on" data-accent="en-GB">UK</button><button data-accent="en-US">US</button></span></span>
+      <span>Tốc độ: <span class="seg" id="rateSeg"><button class="on" data-rate="0.9">Bình thường</button><button data-rate="0.6">Chậm</button></span></span>
+      <span class="known-count" id="knownCount"></span>
+    </div>
+    <div class="vgrid" id="vgrid"></div>
+  </div>
+</section>
+
+<!-- =============================== LISTENING =============================== -->
+<section class="panel" id="tab-listening">
+  <div class="card">
+    <span class="eyebrow">Part 1 · Listening</span>
+    <h2>A telephone call: booking tickets for a book fair</h2>
+    <p class="task">Một người đàn ông gọi điện đặt vé đi hội chợ sách. Làm <b>Exercise 1</b> trước khi nghe, sau đó nghe <b>Track 16</b> (câu 1–7) và <b>Track 17</b> (câu 8–12).</p>
+  </div>
+
+  <div class="card">
+    <h3>Exercise 1 · Pre-listening</h3>
+    <p class="task">Before you listen, what do you think you will need to complete each question (1–7) in the form below? Choose an option, <b>a–e</b>. You may choose one option more than once.</p>
+    <ul class="legend">
+      <li><b>a</b> a word only</li><li><b>b</b> a number only</li><li><b>c</b> a number and two words</li><li><b>d</b> two words</li><li><b>e</b> a combination of letters and numbers</li>
+    </ul>
+    <div class="pregrid">
+      <div class="row"><span>Last name</span><span class="gap" data-q="LP1" data-opts="a,b,c,d,e"></span></div>
+      <div class="row"><span>Address</span><span class="gap" data-q="LP2" data-opts="a,b,c,d,e"></span></div>
+      <div class="row"><span>Postcode</span><span class="gap" data-q="LP3" data-opts="a,b,c,d,e"></span></div>
+      <div class="row"><span>Home phone</span><span class="gap" data-q="LP4" data-opts="a,b,c,d,e"></span></div>
+      <div class="row"><span>Label before 0872 298 1191</span><span class="gap" data-q="LP5" data-opts="a,b,c,d,e"></span></div>
+      <div class="row"><span>Between 9 a.m. and … p.m.</span><span class="gap" data-q="LP6" data-opts="a,b,c,d,e"></span></div>
+      <div class="row"><span>Date of visit: … 7th</span><span class="gap" data-q="LP7" data-opts="a,b,c,d,e"></span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Exercise 2 · Questions 1–7 · Form completion</h3>
+    <p class="task">Complete the form below. Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.</p>
+    <div class="player" data-audio="t16"></div>
+    <div class="sheet">
+      <h4>International Book Fair</h4>
+      <p class="sub">Ticket Booking Form</p>
+      <div class="fr"><span class="lab">First name:</span> Angus</div>
+      <div class="fr"><span class="lab">Last name:</span> <span class="gap" data-q="L1"></span></div>
+      <div class="fr"><span class="lab">Address:</span> <span class="gap" data-q="L2"></span>, Wallington, Oxford</div>
+      <div class="fr"><span class="lab">Postcode:</span> <span class="gap" data-q="L3"></span></div>
+      <div class="fr"><span class="lab">Phone number:</span></div>
+      <div class="fr"><span class="lab">&nbsp;&nbsp;Home:</span> <span class="gap" data-q="L4"></span></div>
+      <div class="fr"><span class="lab">&nbsp;&nbsp;<span class="gap sm" data-q="L5"></span></span> : 0872 298 1191 (Between 9 a.m. and <span class="gap sm" data-q="L6"></span> p.m.)</div>
+      <div class="fr"><span class="lab">Date of visit:</span> <span class="gap" data-q="L7"></span> 7th</div>
+    </div>
+    <div class="hint"><b>Mẹo:</b> Tên riêng, tên đường, thứ và tháng phải <b>viết hoa</b> và đúng chính tả. Postcode và số điện thoại: nghe đến khi thông tin được <b>xác nhận lại</b>.</div>
+  </div>
+
+  <div class="card">
+    <h3>Questions 8–12 · Multiple choice</h3>
+    <p class="task">Choose the correct letter, <b>A, B or C</b>.</p>
+    <div class="hint"><b>Trước khi nghe:</b> gạch chân key words ở dòng đầu mỗi câu (ví dụ câu 8: <i>send · tickets</i>). Trong bài nghe, cả 3 phương án thường <b>đều được nhắc đến</b>; chú ý những từ đổi ý như <i>but, actually, alternatively, unless</i>.</div>
+    <div class="player" data-audio="t17"></div>
+
+    <div class="mcq" data-q="L8">
+      <p class="stem"><span class="qn">8</span>How will the woman send the man’s tickets?</p>
+      <label><input type="radio" name="L8" value="A"><span class="lt">A</span>by email</label>
+      <label><input type="radio" name="L8" value="B"><span class="lt">B</span>by post</label>
+      <label><input type="radio" name="L8" value="C"><span class="lt">C</span>by text message</label>
+    </div>
+    <div class="mcq" data-q="L9">
+      <p class="stem"><span class="qn">9</span>The author Sandra Harrington will</p>
+      <label><input type="radio" name="L9" value="A"><span class="lt">A</span>tell people about her latest book.</label>
+      <label><input type="radio" name="L9" value="B"><span class="lt">B</span>read extracts from one of her earlier books.</label>
+      <label><input type="radio" name="L9" value="C"><span class="lt">C</span>explain where writers get their ideas from.</label>
+    </div>
+    <div class="mcq" data-q="L10">
+      <p class="stem"><span class="qn">10</span>To go to one of the author talks, the man must</p>
+      <label><input type="radio" name="L10" value="A"><span class="lt">A</span>reserve some tickets online before he goes.</label>
+      <label><input type="radio" name="L10" value="B"><span class="lt">B</span>buy tickets from the Book Fair office.</label>
+      <label><input type="radio" name="L10" value="C"><span class="lt">C</span>complete a form which the woman will send to him.</label>
+    </div>
+    <div class="mcq" data-q="L11">
+      <p class="stem"><span class="qn">11</span>How will the man get to the fair from the city centre?</p>
+      <label><input type="radio" name="L11" value="A"><span class="lt">A</span>by car</label>
+      <label><input type="radio" name="L11" value="B"><span class="lt">B</span>on foot</label>
+      <label><input type="radio" name="L11" value="C"><span class="lt">C</span>by public transport</label>
+    </div>
+    <div class="mcq" data-q="L12">
+      <p class="stem"><span class="qn">12</span>The woman says that the cafés and restaurants at the Book Fair are</p>
+      <label><input type="radio" name="L12" value="A"><span class="lt">A</span>very good.</label>
+      <label><input type="radio" name="L12" value="B"><span class="lt">B</span>extremely expensive.</label>
+      <label><input type="radio" name="L12" value="C"><span class="lt">C</span>better than other places in the area.</label>
+    </div>
+
+    <div class="submit-row">
+      <button class="btn primary" data-submit="listening">Nộp phần Listening</button>
+      <span class="score" id="score-listening"></span>
+    </div>
+  </div>
+  <div class="card expcard" id="exp-listening"></div>
+</section>
+
+<!-- =============================== VOCABULARY PRACTICE =============================== -->
+<section class="panel" id="tab-practice">
+  <div class="card">
+    <span class="eyebrow">Part 2 · Vocabulary</span>
+    <h2>Raise or rise?</h2>
+    <details class="hint" open>
+      <summary><b>Nhắc lại quy tắc</b> (nhấn để ẩn/hiện)</summary>
+      <p style="margin:8px 0 4px"><b>raise</b> /reɪz/ + <u>tân ngữ</u> (ai đó làm cho cái gì tăng/nâng lên): raise – raised – raised. <i>The college <b>raised</b> its fees.</i></p>
+      <p style="margin:0"><b>rise</b> /raɪz/ — <u>không có tân ngữ</u> (tự nó tăng/lên): rise – rose – risen. <i>The number of visitors <b>rose</b>.</i></p>
+      <p style="margin:6px 0 0">Tự hỏi: <i>“Tăng cái gì?”</i> Nếu ngay sau động từ có câu trả lời (fees, salary, your hand) → <b>raise</b>.</p>
+    </details>
+  </div>
+
+  <div class="card">
+    <h3>Exercise 1</h3>
+    <p class="task">Choose the correct word in these sentences.</p>
+    <ol class="qlist">
+      <li><span class="num">1</span><span>The number of visitors has <span class="choice" data-q="V1_1" data-opts="risen,raised"></span> by 20% this year.</span></li>
+      <li><span class="num">2</span><span>When the college <span class="choice" data-q="V1_2" data-opts="rose,raised"></span> its fees last year, the number of new students fell.</span></li>
+      <li><span class="num">3</span><span>I asked my boss if he could <span class="choice" data-q="V1_3" data-opts="rise,raise"></span> my salary.</span></li>
+      <li><span class="num">4</span><span>The wind <span class="choice" data-q="V1_4" data-opts="rose,raised"></span> in the night, and blew lots of trees down.</span></li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>Exercise 2</h3>
+    <p class="task">Complete these sentences with the correct form of <b>raise</b> or <b>rise</b>.</p>
+    <ol class="qlist">
+      <li class="example"><span class="num">1</span><span>He <span class="ex-ans">raised</span> his eyebrows in surprise when he heard the news. <span class="muted">(example)</span></span></li>
+      <li><span class="num">2</span><span>Sales of electronic books have <span class="gap sm" data-q="V2_2"></span> by 12% a month in the last year.</span></li>
+      <li><span class="num">3</span><span>Please <span class="gap sm" data-q="V2_3"></span> your hand if you want to ask a question.</span></li>
+      <li><span class="num">4</span><span>We sat on the beach early in the morning and watched the sun as it <span class="gap sm" data-q="V2_4"></span>.</span></li>
+      <li><span class="num">5</span><span>Book prices are <span class="gap sm" data-q="V2_5"></span> by about 5% a year.</span></li>
+      <li><span class="num">6</span><span>When the government <span class="gap sm" data-q="V2_6"></span> taxes on books and magazines, a lot of people worried about the future of publishing.</span></li>
+      <li><span class="num">7</span><span>He was sitting down when I entered the room, but he <span class="gap sm" data-q="V2_7"></span> to shake my hand.</span></li>
+      <li><span class="num">8</span><span>As we stood by the side of the river, we realised that the water level was <span class="gap sm" data-q="V2_8"></span> rapidly.</span></li>
+      <li><span class="num">9</span><span>I had to <span class="gap sm" data-q="V2_9"></span> my voice to make myself heard over the noise.</span></li>
+      <li><span class="num">10</span><span>One of the government’s main aims in the next five years is to <span class="gap sm" data-q="V2_10"></span> the level of literacy among the poor.</span></li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>Exercise 3 · Key vocabulary</h3>
+    <p class="task">Arrange the letters in colour to make words. The <b>first and last letters</b> of each word are in their correct place.</p>
+    <ol class="qlist">
+      <li class="example"><span class="num">1</span><span>Could you remind me to pick up some <span class="scr">bhecorurs</span> → <span class="ex-ans">brochures</span> from the travel agency? <span class="muted">(example)</span></span></li>
+      <li><span class="num">2</span><span>I’m under <span class="scr">psusrree</span> <span class="gap" data-q="V3_2"></span> as I have to write a 10,000 word essay by Monday.</span></li>
+      <li><span class="num">3</span><span>At the end of every academic year, <span class="scr">uoynelnmempt</span> <span class="gap" data-q="V3_3"></span> rates rise as people leave school and start looking for work.</span></li>
+      <li><span class="num">4</span><span>You might find something <span class="scr">oinlne</span> <span class="gap" data-q="V3_4"></span> to help you with your project.</span></li>
+      <li><span class="num">5</span><span>I’ve got to go to a <span class="scr">lrteuce</span> <span class="gap" data-q="V3_5"></span> on economics this afternoon.</span></li>
+      <li><span class="num">6</span><span>A: Did you learn anything at the lecture?<br>B: Not really. The speaker gave us a brief <span class="scr">otlniue</span> <span class="gap" data-q="V3_6"></span> of the main points and told us to find out more ourselves.</span></li>
+      <li><span class="num">7</span><span>This year, the amount of college work I have to do has increased <span class="scr">dmlaltraicay</span> <span class="gap" data-q="V3_7"></span>.</span></li>
+      <li><span class="num">8</span><span>A: According to an article I’ve just read, almost 5% of the adult population is <span class="scr">iitaterlle</span> <span class="gap" data-q="V3_8"></span>.<br>B: That’s shocking. Everybody should be able to read and write.</span></li>
+      <li><span class="num">9</span><span>A: Have you managed to make any <span class="scr">pesrorgs</span> <span class="gap" data-q="V3_9"></span> with your essay?<br>B: Not really. None of the books I need are in the library.</span></li>
+      <li><span class="num">10</span><span>A: Have you had any <span class="scr">fcebadek</span> <span class="gap" data-q="V3_10"></span> from your tutor on the essay you wrote?<br>B: Yes, he was very positive about it.</span></li>
+    </ol>
+    <div class="submit-row" style="margin-top:18px">
+      <button class="btn primary" data-submit="practice">Nộp phần Vocabulary</button>
+      <span class="score" id="score-practice"></span>
+    </div>
+  </div>
+  <div class="card expcard" id="exp-practice"></div>
+</section>
+
+<!-- =============================== READING =============================== -->
+<section class="panel" id="tab-reading">
+  <div class="split">
+    <div class="pane card">
+      <div class="ptools">
+        <span>Bôi đen chữ để <b>highlight</b>; nhấn vào chỗ đã highlight để bỏ.</span>
+        <button class="btn-s" id="clearHl">Xóa highlight</button>
+      </div>
+      <article class="passage" id="passage">
+        <h2>Graphic Novels</h2>
+        <p class="standfirst">People who think graphic novels are just comics with a different name should think again.</p>
+        <p><span class="pl">A</span>Graphic novels, as the name suggests, are books written and illustrated in the style of a comic book. The term <i>graphic novel</i> was first used in 1978 by author and artist Will Eisner to distinguish a comic novel he had written and illustrated from newspaper comic strips. He described graphic novels as consisting of ‘sequential art’ – a series of illustrations which, when viewed in order, tell a story.</p>
+        <p><span class="pl">B</span>Although today’s graphic novels are a recent phenomenon, <span class="ev" data-ev="RM7">this basic way of telling stories has been used in various forms for centuries. Early cave drawings, hieroglyphics and medieval tapestries are examples of this.</span> <span class="ev" data-ev="RM4">The term graphic novel is now generally used to describe any book in a comic format that resembles a novel in length and narrative development.</span></p>
+        <p><span class="pl">C</span><span class="ev" data-ev="RM1">Many adults feel that graphic novels are not the type of reading material that will help young people become good readers. They believe that graphic novels are somehow a bad influence that prevent ‘real’ reading. In other words, they think that they are not ‘real’ books.</span></p>
+        <p><span class="pl">D</span>However, many quality graphic novels are now being seen as a method of storytelling <span class="ev" data-ev="RM5">on the same level as novels, films or audio books</span>. From originally appealing to a small following of enthusiasts, they are now being accepted by librarians and teachers as proper literature for children and young adults. <span class="ev" data-ev="RU1">The main advantages are that they promote literacy, and attract and motivate young people to read.</span></p>
+        <p data-ev="RU2 RU3"><span class="pl">E</span>How do we know this? In the last few years, teachers and school libraries have reported outstanding success getting children to read with graphic novels. Many have mentioned the motivational factor of the graphic novel. This has been especially true with <span class="ev" data-ev="RT7">children who are usually reluctant to read</span>, especially boys. <span class="ev" data-ev="RT8">The colourful pictures attract them</span>, and then encourage them to <span class="ev" data-ev="RT9">find out what the story is about</span>. Providing young people of all abilities with a wide range of reading materials, including graphic novels, can help them become lifelong readers.</p>
+        <p data-ev="RU2 RU3"><span class="pl">F</span>Furthermore, one of the main benefits of a graphic novel is that it can help <span class="ev" data-ev="RT11">students who are learning a foreign language</span>, and who are having problems <span class="ev" data-ev="RT10">improving their reading skills</span>. This is because <span class="ev" data-ev="RM3 RT12">the pictures provide clues to the meaning of the words</span>. <span class="ev" data-ev="RT11">Language learners</span> are therefore more motivated by graphic novels, and will <span class="ev" data-ev="RM3 RT13">acquire new vocabulary more quickly</span>.</p>
+        <p><span class="pl">G</span>Many teachers have reported great success when they have used graphic novels with their students, <span class="ev" data-ev="RM2">especially in the areas of English, social studies and art</span>. They have discovered that, just like traditional forms of literature, they can be useful tools for helping students examine aspects of history, science, literature and art.</p>
+        <p><span class="pl">H</span>The idea that graphic novels are too simple to be regarded as serious reading is no longer valid. The excellent graphic novels available today demand many of the same skills that are needed to understand traditional works of fiction. <span class="ev" data-ev="RM6">Often they actually contain more sophisticated vocabulary than traditional books.</span> Reading them can help students develop the skills that are necessary to read more challenging works.</p>
+      </article>
+    </div>
+
+    <div>
+      <div class="card">
+        <span class="eyebrow">Part 3 · Reading</span>
+        <h3>Exercise 1 · Prediction</h3>
+        <p class="task">Look at the title and the subheading. Which sentence summarises what the passage will say? Then quickly read the passage to check.</p>
+        <div class="mcq" data-q="R0" style="margin:0">
+          <label><input type="radio" name="R0" value="a"><span class="lt">a</span>Graphic novels are generally a good thing.</label>
+          <label><input type="radio" name="R0" value="b"><span class="lt">b</span>Graphic novels are generally a bad thing.</label>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Exercise 2 · Questions 1–7 · Matching information</h3>
+        <p class="task">The passage has eight paragraphs, <b>A–H</b>. Which paragraph contains the following information? <b>NB</b> You may use any letter more than once.</p>
+        <div class="hint"><b>Cách làm:</b> gạch key words trong câu hỏi → nghĩ cách nói khác (paraphrase) → quét tìm trong bài.</div>
+        <div class="mrow"><span class="txt"><span class="qn">1</span>People with negative attitudes towards graphic novels.</span><span class="gap" data-q="RM1" data-opts="A,B,C,D,E,F,G,H" data-nonum></span></div>
+        <div class="mrow"><span class="txt"><span class="qn">2</span>A variety of school subjects where graphic novels can play an important role.</span><span class="gap" data-q="RM2" data-opts="A,B,C,D,E,F,G,H" data-nonum></span></div>
+        <div class="mrow"><span class="txt"><span class="qn">3</span>Why a graphic novel’s visual element speeds up learning.</span><span class="gap" data-q="RM3" data-opts="A,B,C,D,E,F,G,H" data-nonum></span></div>
+        <div class="mrow"><span class="txt"><span class="qn">4</span>A modern definition of graphic novels.</span><span class="gap" data-q="RM4" data-opts="A,B,C,D,E,F,G,H" data-nonum></span></div>
+        <div class="mrow"><span class="txt"><span class="qn">5</span>Graphic novels are as good as any other method of telling a story.</span><span class="gap" data-q="RM5" data-opts="A,B,C,D,E,F,G,H" data-nonum></span></div>
+        <div class="mrow"><span class="txt"><span class="qn">6</span>Graphic novels sometimes use advanced words.</span><span class="gap" data-q="RM6" data-opts="A,B,C,D,E,F,G,H" data-nonum></span></div>
+        <div class="mrow"><span class="txt"><span class="qn">7</span>The historical use of pictures as a method of storytelling.</span><span class="gap" data-q="RM7" data-opts="A,B,C,D,E,F,G,H" data-nonum></span></div>
+      </div>
+
+      <div class="card">
+        <h3>Exercise 3 · Understanding the questions</h3>
+        <p class="task">Read the instructions for Questions 7–13 below (<i>Complete the table. Choose NO MORE THAN TWO WORDS from the passage for each answer.</i>) and answer:</p>
+        <div class="mrow"><span class="txt"><span class="qn">1</span>Which paragraph introduces the subject of the table?</span><span class="gap" data-q="RU1" data-opts="A,B,C,D,E,F,G,H" data-nonum></span></div>
+        <div class="mrow"><span class="txt"><span class="qn">1</span>Which two paragraphs contain the information itself?</span><span style="display:flex;gap:6px"><span class="gap" data-q="RU2" data-opts="A,B,C,D,E,F,G,H" data-nonum></span><span class="gap" data-q="RU3" data-opts="A,B,C,D,E,F,G,H" data-nonum></span></span></div>
+        <div class="mrow"><span class="txt"><span class="qn">2</span>What is the maximum number of words you can write in each gap?</span><span class="gap" data-q="RU4" data-opts="One,Two,Three" data-nonum></span></div>
+        <div class="mrow"><span class="txt"><span class="qn">3</span>Can you answer using your own words?</span><span class="gap" data-q="RU5" data-opts="Yes,No" data-nonum></span></div>
+      </div>
+
+      <div class="card">
+        <h3>Exercise 4 · Questions 7–13 · Table completion</h3>
+        <p class="task">Complete the table below. Choose <b>NO MORE THAN TWO WORDS</b> from the passage for each answer.</p>
+        <p style="text-align:center;font-weight:700;margin:6px 0 10px">The Advantages of Graphic Novels</p>
+        <table class="mtable">
+          <thead><tr><th>Advantages</th><th>Who benefits?</th><th>How it works</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>They provide motivation to read.</td>
+              <td><span class="gap sm" data-q="RT7" data-max="2"></span> readers</td>
+              <td>They are attracted by <span class="gap sm" data-q="RT8" data-max="2"></span>. This encourages them to find out what happens in the <span class="gap sm" data-q="RT9" data-max="2"></span>.</td>
+            </tr>
+            <tr>
+              <td>They help improve a student’s <span class="gap sm" data-q="RT10" data-max="2"></span>.</td>
+              <td><span class="gap sm" data-q="RT11" data-max="2"></span> learners</td>
+              <td>The pictures act as visual <span class="gap sm" data-q="RT12" data-max="2"></span>. The student develops a larger <span class="gap sm" data-q="RT13" data-max="2"></span>.</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="hint"><b>Mẹo:</b> nhìn các từ xung quanh chỗ trống để đoán loại từ (ví dụ <i>a larger …</i> → cần một danh từ). Chép <b>đúng chính tả</b> như trong bài.</div>
+        <div class="submit-row">
+          <button class="btn primary" data-submit="reading">Nộp phần Reading</button>
+          <span class="score" id="score-reading"></span>
+        </div>
+      </div>
+      <div class="card expcard" id="exp-reading"></div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================== TRANSCRIPT & KEY =============================== -->
+<section class="panel" id="tab-answers">
+  <div class="card">
+    <span class="eyebrow">Audio script</span>
+    <h2>Transcript · Track 16 & 17</h2>
+    <p class="task">Transcript sẽ mở sau khi em <b>nộp phần Listening</b>. Phần tô màu là chỗ chứa đáp án; số nhỏ là số câu hỏi.</p>
+    <div id="transcript"><div class="locked"><div><b>Đang khóa</b><br>Hãy làm và nộp phần Listening trước nhé.</div></div></div>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Answer key</span>
+    <h2>Đáp án</h2>
+    <p class="task">Đáp án từng phần sẽ hiện sau khi em nộp phần đó. Giải thích chi tiết nằm ngay dưới mỗi bài.</p>
+    <div class="keygrid">
+      <div><h3>Listening</h3><div id="key-listening"></div></div>
+      <div><h3>Vocabulary</h3><div id="key-practice"></div></div>
+      <div><h3>Reading</h3><div id="key-reading"></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="dock">
+  <div class="wrap">
+    <div class="sum" id="sum">Chưa nộp phần nào.</div>
+    <button class="btn ghost" id="resetBtn" title="Xóa toàn bộ bài làm trên máy này">Làm lại</button>
+    <span class="sent" id="sentNote"></span>
+    <button class="btn ghost" id="copyBtn" title="Copy bài làm để gửi qua tin nhắn">Copy</button>
+    <button class="btn primary" id="sendBtn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
+      Gửi bài cho cô</button>
+  </div>
+</div>
+
+<button id="hlBtn" type="button">Highlight</button>
+<div class="modal" id="modal" hidden><div class="mbox" role="dialog" aria-modal="true"><h3 id="mTitle"></h3><div id="mBody"></div><div class="acts"><button class="btn ghost" id="mCancel">Hủy</button><button class="btn primary" id="mOk">Đồng ý</button></div></div></div>
+<div class="toast" id="toast"></div>
+
+<template id="tpl-transcript">
+  <div class="tr">
+    <h4>Track 16</h4>
+    <p><span class="sp">Advisor</span><span>Good morning, International Book Fair ticket office. How can I help?</span></p>
+    <p><span class="sp">Caller</span><span>Oh, hello. I’d like to book some tickets for the fair, please. And I have a few questions about the event as well, if that’s OK.</span></p>
+    <p><span class="sp">Advisor</span><span>Certainly. Well, let’s deal with the tickets first. Er, can I just take your details first?</span></p>
+    <p><span class="sp">Caller</span><span>Sure.</span></p>
+    <p><span class="sp">Advisor</span><span>Let’s start with your name and address.</span></p>
+    <p><span class="sp">Caller</span><span>OK, it’s Wallace. Angus Wallace.</span></p>
+    <p><span class="sp">Advisor</span><span>Could you spell your surname for me, please?</span></p>
+    <p><span class="sp">Caller</span><span>Of course. It’s <span class="tq" data-ev="L1">W-A-L-L-A-C-E</span><span class="qb">1</span>.</span></p>
+    <p><span class="sp">Advisor</span><span>Sorry, was that one L or two?</span></p>
+    <p><span class="sp">Caller</span><span>Two, er, double L.</span></p>
+    <p><span class="sp">Advisor</span><span>Thanks, and your address?</span></p>
+    <p><span class="sp">Caller</span><span>OK, that’s <span class="tq" data-ev="L2">14 Rose Hill</span><span class="qb">2</span> …</span></p>
+    <p><span class="sp">Advisor</span><span>14, Rose Hill. Is that ‘rose’, like the flower?</span></p>
+    <p><span class="sp">Caller</span><span>That’s right, and it’s in Wallington.</span></p>
+    <p><span class="sp">Advisor</span><span>Oh, I know Wallington. It’s just outside Oxford, isn’t it?</span></p>
+    <p><span class="sp">Caller</span><span>That’s right. And the postcode is OX13 3NJ.</span></p>
+    <p><span class="sp">Advisor</span><span>OX30, 3MJ.</span></p>
+    <p><span class="sp">Caller</span><span>No, <span class="tq" data-ev="L3">OX13, and it’s N for November, not M for Mike</span><span class="qb">3</span>.</span></p>
+    <p><span class="sp">Advisor</span><span>Sorry, OX13 3NJ. Thank you. Do you have a contact number?</span></p>
+    <p><span class="sp">Caller</span><span>I do. It’s <span class="tq" data-ev="L4">0872 344 9162</span><span class="qb">4</span>.</span></p>
+    <p><span class="sp">Advisor</span><span>0872 344 9162.</span></p>
+    <p><span class="sp">Caller</span><span>Right. That’s my home number. If I’m not in, I can be contacted <span class="tq" data-ev="L5">at work</span><span class="qb">5</span>, on 0872 298 1191. I’m usually there from 9 in the morning <span class="tq" data-ev="L6">until 5.30</span><span class="qb">6</span> in the evening.</span></p>
+    <p><span class="sp">Advisor</span><span>And how many tickets would you like?</span></p>
+    <p><span class="sp">Caller</span><span>Two, please. For the Saturday.</span></p>
+    <p><span class="sp">Advisor</span><span>Two for <span class="tq" data-ev="L7">Saturday May 7th</span><span class="qb">7</span>.</span></p>
+    <p><span class="sp">Caller</span><span>That’s right.</span></p>
+
+    <h4>Track 17</h4>
+    <p><span class="sp">Caller</span><span>How will you send the tickets?</span></p>
+    <p><span class="sp">Advisor</span><span>I can give you a couple of options. The first is by email, but of course you’ll need to print them out yourself. Alternatively, there’s 24 Hour Speedmail.</span></p>
+    <p><span class="sp">Caller</span><span>What’s that?</span></p>
+    <p><span class="sp">Advisor</span><span>Well, <span class="tq" data-ev="L8">we send them to you by mail</span><span class="qb">8</span>, and you’ll get them the next day. We’ll also send you a text message to your mobile to let you know they’re on their way.</span></p>
+    <p><span class="sp">Caller</span><span>I think I’ll go for that option.</span></p>
+    <p><span class="sp">Advisor</span><span>Fine. Now, you had some questions?</span></p>
+    <p><span class="sp">Caller</span><span>Yes, I understand that there are some talks being given by authors. There’s one in particular I’d like to go to, by the novelist Sandra Harrington. Do you know what she’ll be talking about?</span></p>
+    <p><span class="sp">Advisor</span><span>Well, <span class="tq" data-ev="L9">she’s got a new novel which just came out, so she’ll be talking about that</span><span class="qb">9</span>, and will probably read a few bits from it. She’ll also be answering some questions about the book she wrote last year, er, I can’t remember what it was called …</span></p>
+    <p><span class="sp">Caller</span><span><i>Fire and Eagles</i>?</span></p>
+    <p><span class="sp">Advisor</span><span>That’s the one. You’ll probably remember she got into a bit of trouble because some people said she had copied another writer’s ideas. So, it should be quite interesting.</span></p>
+    <p><span class="sp">Caller</span><span>And do I need to book a place in advance if I want to go to one of the talks?</span></p>
+    <p><span class="sp">Advisor</span><span>You do, yes. You need tickets, and <span class="tq" data-ev="L10">you can only get them in advance, by filling in a form on our website</span><span class="qb">10</span>. You then pick them up from the ticket office when you arrive at the fair. We’ll send you more information about the talks when we send you your tickets for the fair itself.</span></p>
+    <p><span class="sp">Caller</span><span>How much are they?</span></p>
+    <p><span class="sp">Advisor</span><span>Oh, nothing, they’re free.</span></p>
+    <p><span class="sp">Caller</span><span>Great, thanks. And what’s the best way of getting to the fair from the city centre?</span></p>
+    <p><span class="sp">Advisor</span><span>Are you driving?</span></p>
+    <p><span class="sp">Caller</span><span>Probably not, what with the way the traffic is these days.</span></p>
+    <p><span class="sp">Advisor</span><span>Well, <span class="tq" data-ev="L11">Dukes Court underground station</span> is only a minute’s walk away. Does that help?</span></p>
+    <p><span class="sp">Caller</span><span>I’m only a short walk from a station at my end, so <span class="tq" data-ev="L11">that’s probably my best option</span><span class="qb">11</span>. OK, one last question. Is there anywhere to eat at the fair?</span></p>
+    <p><span class="sp">Advisor</span><span>Oh, there are lots of cafés and restaurants there. They’re generally OK, but <span class="tq" data-ev="L12">unless you’re prepared to spend a fortune on a sandwich and a cold drink</span><span class="qb">12</span>, I’d go somewhere else.</span></p>
+    <p><span class="sp">Caller</span><span>Such as?</span></p>
+    <p><span class="sp">Advisor</span><span>Well, you’ll be much better off going to one of the cafés or restaurants in the streets nearby. Don’t tell anyone I said that, though.</span></p>
+    <p><span class="sp">Caller</span><span>I won’t! Thanks. So, how should I pay for …</span></p>
+  </div>
+</template>
+
+<script>
+(() => {
+"use strict";
+
+/* ====================================================================
+   CẤU HÌNH — giáo viên chỉnh ở đây
+   - AUDIO: đường dẫn file mp3 (đặt trong thư mục audio/ cạnh file html
+     trên GitHub, hoặc dán link trực tiếp tới file mp3).
+   - FORM_ENDPOINT: nơi nhận bài làm qua email (FormSubmit).
+   - Thêm ?teacher=1 vào cuối link để xem toàn bộ đáp án.
+   ==================================================================== */
+const AUDIO = { t16: "audio/track16.mp3", t17: "audio/track17.mp3" };
+const STORE = "ielts-u7-bookfair-v1";
+/* Email nhận bài (FormSubmit). Sau khi kích hoạt, có thể thay email bằng chuỗi ngẫu nhiên FormSubmit gửi cho cô. */
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/maibuingoc.662@gmail.com";
+const TEACHER = new URLSearchParams(location.search).has("teacher");
+
+/* =========================== VOCABULARY DATA =========================== */
+/* grp: L = Listening, R = Reading, K = Key vocabulary (Part 2) */
+const VOCAB = [
+  // ---------- LISTENING ----------
+  {w:"book", pos:"verb · noun", ipa:"/bʊk/", grp:"L", senses:[
+    {t:"verb", en:"to arrange to have a ticket, seat, room, etc. at a particular time in the future", vi:"đặt trước (vé, chỗ, phòng, bàn)", ex:"I’d like to <b>book</b> some tickets for the fair, please."},
+    {t:"noun", en:"a set of printed pages fastened together inside a cover", vi:"cuốn sách", ex:"She has just written a new <b>book</b> about history."}],
+    fam:"<b>booking</b> (n) sự đặt chỗ · <b>book in advance</b> đặt trước"},
+  {w:"fair", pos:"noun · adjective", ipa:"/feə(r)/", grp:"L", senses:[
+    {t:"noun", en:"a large event where people or companies show and sell their products", vi:"hội chợ, triển lãm", ex:"The International Book <b>Fair</b> opens on Saturday."},
+    {t:"adj", en:"treating people equally; right and reasonable", vi:"công bằng", ex:"It isn’t <b>fair</b> that he got more time than me."},
+    {t:"adj", en:"(hair or skin) pale or light in colour", vi:"(tóc) vàng nhạt, (da) trắng", ex:"She has <b>fair</b> hair and blue eyes."}],
+    fam:"<b>unfair</b> (adj) không công bằng · <b>fairly</b> (adv) khá; một cách công bằng"},
+  {w:"surname", pos:"noun", ipa:"/ˈsɜːneɪm/", grp:"L", senses:[
+    {t:"noun", en:"the name that you share with your family", vi:"họ", ex:"Could you spell your <b>surname</b> for me, please?"}],
+    fam:"Đồng nghĩa: <b>last name</b>, <b>family name</b> · Trái nghĩa: <b>first name</b> (tên)"},
+  {w:"postcode", pos:"noun", ipa:"/ˈpəʊstkəʊd/", grp:"L", senses:[
+    {t:"noun", en:"a group of letters and/or numbers added to an address so that post can be sorted", vi:"mã bưu chính", ex:"The <b>postcode</b> is OX13 3NJ."}],
+    fam:"Anh-Mỹ: <b>zip code</b>"},
+  {w:"deal with", pos:"phrasal verb", ipa:"/ˈdiːl wɪð/", grp:"L", senses:[
+    {t:"phr v", en:"to take action to do a task or solve a problem", vi:"giải quyết, xử lý", ex:"Let’s <b>deal with</b> the tickets first."},
+    {t:"phr v", en:"to do business with a person or company", vi:"giao dịch, làm việc với", ex:"Our shop <b>deals with</b> customers from many countries."}],
+    fam:"Quá khứ: <b>dealt</b> /delt/"},
+  {w:"contact", pos:"verb · noun", ipa:"/ˈkɒntækt/", grp:"L", senses:[
+    {t:"verb", en:"to communicate with somebody by phone, email, letter, etc.", vi:"liên lạc, liên hệ", ex:"If I’m not in, I can be <b>contacted</b> at work."},
+    {t:"noun", en:"communication with somebody", vi:"sự liên lạc; thông tin liên hệ", ex:"Do you have a <b>contact</b> number? · We keep in <b>contact</b> by email."}],
+    fam:"<b>contact number</b> số điện thoại liên hệ · <b>keep in contact (with)</b> giữ liên lạc"},
+  {w:"option", pos:"noun", ipa:"/ˈɒpʃn/", grp:"L", senses:[
+    {t:"noun", en:"something that you can choose to have or do", vi:"lựa chọn, phương án", ex:"I can give you a couple of <b>options</b>. · I think I’ll go for that <b>option</b>."}],
+    fam:"<b>optional</b> (adj) không bắt buộc · <b>go for an option</b> chọn phương án"},
+  {w:"print out", pos:"phrasal verb", ipa:"/ˌprɪnt ˈaʊt/", grp:"L", senses:[
+    {t:"phr v", en:"to produce a paper copy of a document from a computer", vi:"in ra (giấy)", ex:"You’ll need to <b>print</b> the tickets <b>out</b> yourself."}],
+    fam:"<b>printout</b> (n) bản in · <b>printer</b> (n) máy in"},
+  {w:"alternatively", pos:"adverb", ipa:"/ɔːlˈtɜːnətɪvli/", grp:"L", senses:[
+    {t:"adv", en:"used to suggest another possibility", vi:"hoặc là, theo cách khác", ex:"The first is by email. <b>Alternatively</b>, there’s 24 Hour Speedmail."}],
+    fam:"<b>alternative</b> (n/adj) sự lựa chọn khác; khác, thay thế"},
+  {w:"novelist", pos:"noun", ipa:"/ˈnɒvəlɪst/", grp:"L", senses:[
+    {t:"noun", en:"a person who writes novels", vi:"tiểu thuyết gia, nhà văn", ex:"There is a talk by the <b>novelist</b> Sandra Harrington."}],
+    fam:"<b>novel</b> (n) tiểu thuyết · <b>author</b> (n) tác giả"},
+  {w:"extract", pos:"noun · verb", ipa:"n /ˈekstrækt/ · v /ɪkˈstrækt/", grp:"L", senses:[
+    {t:"noun", en:"a short part of a book, poem, film, etc.", vi:"đoạn trích", ex:"She will read <b>extracts</b> from her new novel."},
+    {t:"verb", en:"to remove or take something out, often with effort", vi:"lấy ra, nhổ, chiết xuất", ex:"The dentist <b>extracted</b> one of my teeth."}],
+    fam:"Lưu ý trọng âm: danh từ nhấn âm 1 (<b>EX</b>tract), động từ nhấn âm 2 (ex<b>TRACT</b>)"},
+  {w:"copy", pos:"verb · noun", ipa:"/ˈkɒpi/", grp:"L", senses:[
+    {t:"verb", en:"to do or make something the same as somebody else, often unfairly", vi:"sao chép, bắt chước", ex:"Some people said she had <b>copied</b> another writer’s ideas."},
+    {t:"noun", en:"one example of a book, newspaper, etc.", vi:"bản (sách, báo)", ex:"The library has three <b>copies</b> of this novel."}],
+    fam:"<b>copy from</b> chép của ai · <b>a copy of</b> một bản của"},
+  {w:"in advance", pos:"phrase", ipa:"/ɪn ədˈvɑːns/", grp:"L", senses:[
+    {t:"phrase", en:"before a particular time or event", vi:"trước (thời điểm, sự kiện)", ex:"You can only get the tickets <b>in advance</b>."}],
+    fam:"<b>book in advance</b> đặt trước · <b>pay in advance</b> trả trước"},
+  {w:"reserve", pos:"verb", ipa:"/rɪˈzɜːv/", grp:"L", senses:[
+    {t:"verb", en:"to ask for a seat, table, ticket, etc. to be kept for you", vi:"đặt trước, giữ chỗ", ex:"He must <b>reserve</b> some tickets online before he goes."},
+    {t:"verb", en:"to keep something for a special person or purpose", vi:"dành riêng", ex:"These seats are <b>reserved</b> for elderly people."}],
+    fam:"<b>reservation</b> (n) sự đặt chỗ · đồng nghĩa: <b>book</b>"},
+  {w:"form", pos:"noun · verb", ipa:"/fɔːm/", grp:"L", senses:[
+    {t:"noun", en:"a document with spaces where you write information", vi:"mẫu đơn, phiếu", ex:"You can get them by filling in a <b>form</b> on our website."},
+    {t:"noun", en:"a type or kind of something", vi:"hình thức, dạng", ex:"Comics are a popular <b>form</b> of storytelling."},
+    {t:"verb", en:"to make or create something; to start to exist", vi:"tạo thành, hình thành", ex:"The students <b>formed</b> groups of three."}],
+    fam:"<b>fill in / complete a form</b> điền vào phiếu"},
+  {w:"pick up", pos:"phrasal verb", ipa:"/ˌpɪk ˈʌp/", grp:"L", senses:[
+    {t:"phr v", en:"to collect something from a place", vi:"lấy, nhận (đồ)", ex:"You then <b>pick</b> them <b>up</b> from the ticket office."},
+    {t:"phr v", en:"to go and get somebody, usually in a car", vi:"đón (ai)", ex:"My dad <b>picks</b> me <b>up</b> after school."},
+    {t:"phr v", en:"to learn something without really studying it", vi:"học được (một cách tự nhiên)", ex:"I <b>picked up</b> some German words on holiday."}],
+    fam:"Tân ngữ là đại từ phải đứng giữa: <b>pick them up</b> (không nói <i>pick up them</i>)"},
+  {w:"underground", pos:"noun · adjective", ipa:"/ˈʌndəɡraʊnd/", grp:"L", senses:[
+    {t:"noun", en:"(British English) a railway system under the ground in a city", vi:"tàu điện ngầm", ex:"Dukes Court <b>underground</b> station is only a minute’s walk away."},
+    {t:"adj", en:"under the surface of the ground", vi:"dưới mặt đất, ngầm", ex:"There is an <b>underground</b> car park."}],
+    fam:"Đồng nghĩa: <b>the Tube</b> (London), <b>subway</b> / <b>metro</b> · <b>public transport</b> giao thông công cộng"},
+  {w:"traffic", pos:"noun", ipa:"/ˈtræfɪk/", grp:"L", senses:[
+    {t:"noun", en:"the vehicles that are on a road at a particular time", vi:"giao thông, xe cộ trên đường", ex:"Probably not, what with the way the <b>traffic</b> is these days."}],
+    fam:"<b>heavy traffic</b> đông xe · <b>traffic jam</b> tắc đường (danh từ không đếm được)"},
+  {w:"fortune", pos:"noun", ipa:"/ˈfɔːtʃuːn/", grp:"L", senses:[
+    {t:"noun", en:"a very large amount of money", vi:"khoản tiền rất lớn, gia tài", ex:"Unless you’re prepared to spend a <b>fortune</b> on a sandwich, I’d go somewhere else."},
+    {t:"noun", en:"chance or luck", vi:"vận may", ex:"I had the good <b>fortune</b> to meet a famous writer."}],
+    fam:"<b>spend / cost a fortune</b> tốn rất nhiều tiền · <b>fortunately</b> (adv) may mắn thay"},
+  {w:"better off", pos:"adjective", ipa:"/ˌbetər ˈɒf/", grp:"L", senses:[
+    {t:"adj", en:"in a better situation if you do something", vi:"tốt hơn, có lợi hơn (nếu làm gì)", ex:"You’ll be much <b>better off</b> going to a café in the streets nearby."},
+    {t:"adj", en:"having more money than before or than others", vi:"khá giả hơn", ex:"Their family is <b>better off</b> now than ten years ago."}],
+    fam:"<b>be better off + V-ing</b> nên làm gì thì tốt hơn"},
+  {w:"nearby", pos:"adjective · adverb", ipa:"/ˌnɪəˈbaɪ/", grp:"L", senses:[
+    {t:"adj/adv", en:"not far away", vi:"gần đây, lân cận", ex:"Go to one of the cafés in the streets <b>nearby</b>. · We live in a <b>nearby</b> town."}],
+    fam:"Tính từ đứng trước danh từ (<b>a nearby station</b>), trạng từ đứng sau (<b>the streets nearby</b>)"},
+
+  // ---------- READING ----------
+  {w:"graphic novel", pos:"noun", ipa:"/ˌɡræfɪk ˈnɒvl/", grp:"R", senses:[
+    {t:"noun", en:"a book that tells a long story using pictures in the style of a comic", vi:"tiểu thuyết đồ họa (truyện tranh dài)", ex:"<b>Graphic novels</b> are books written and illustrated in the style of a comic book."}],
+    fam:"<b>comic</b> (n) truyện tranh · <b>comic strip</b> truyện tranh ngắn trên báo"},
+  {w:"illustrate", pos:"verb", ipa:"/ˈɪləstreɪt/", grp:"R", senses:[
+    {t:"verb", en:"to draw pictures for a book, magazine, etc.", vi:"vẽ minh họa", ex:"The book was written and <b>illustrated</b> by the same artist."},
+    {t:"verb", en:"to make the meaning of something clearer by using examples", vi:"minh họa, làm rõ (bằng ví dụ)", ex:"This story <b>illustrates</b> how important friendship is."}],
+    fam:"<b>illustration</b> (n) tranh minh họa · <b>illustrator</b> (n) họa sĩ minh họa"},
+  {w:"distinguish", pos:"verb", ipa:"/dɪˈstɪŋɡwɪʃ/", grp:"R", senses:[
+    {t:"verb", en:"to recognize or show the difference between two people or things", vi:"phân biệt", ex:"He used the term to <b>distinguish</b> his book <b>from</b> newspaper comic strips."}],
+    fam:"<b>distinguish A from B</b> / <b>distinguish between A and B</b>"},
+  {w:"sequential", pos:"adjective", ipa:"/sɪˈkwenʃl/", grp:"R", senses:[
+    {t:"adj", en:"following in order, one after another", vi:"theo trình tự, nối tiếp", ex:"He described graphic novels as <b>sequential</b> art."}],
+    fam:"<b>sequence</b> (n) trình tự, chuỗi · <b>in sequence</b> theo thứ tự"},
+  {w:"phenomenon", pos:"noun", ipa:"/fəˈnɒmɪnən/", grp:"R", senses:[
+    {t:"noun", en:"a fact or an event that happens, especially one that is new or interesting", vi:"hiện tượng", ex:"Today’s graphic novels are a recent <b>phenomenon</b>."}],
+    fam:"Số nhiều bất quy tắc: <b>phenomena</b> /fəˈnɒmɪnə/"},
+  {w:"resemble", pos:"verb", ipa:"/rɪˈzembl/", grp:"R", senses:[
+    {t:"verb", en:"to look like or be similar to somebody or something", vi:"giống với", ex:"Any book in a comic format that <b>resembles</b> a novel in length."}],
+    fam:"Không có giới từ: <b>resemble sb</b> (không nói <i>resemble to/with</i>) · <b>resemblance</b> (n)"},
+  {w:"narrative", pos:"noun · adjective", ipa:"/ˈnærətɪv/", grp:"R", senses:[
+    {t:"noun", en:"a description of events, especially in a story", vi:"câu chuyện, lời kể", ex:"The film has a simple <b>narrative</b>."},
+    {t:"adj", en:"connected with telling a story", vi:"thuộc về tự sự, kể chuyện", ex:"…a novel in length and <b>narrative</b> development."}],
+    fam:"<b>narrator</b> (n) người kể chuyện · <b>narrate</b> (v) kể lại"},
+  {w:"influence", pos:"noun · verb", ipa:"/ˈɪnfluəns/", grp:"R", senses:[
+    {t:"noun", en:"the effect that somebody or something has on the way a person thinks or behaves", vi:"sự ảnh hưởng", ex:"They believe that graphic novels are a bad <b>influence</b>."},
+    {t:"verb", en:"to have an effect on somebody or something", vi:"ảnh hưởng đến", ex:"Friends can <b>influence</b> what you read."}],
+    fam:"<b>have an influence on</b> · <b>influential</b> (adj) có ảnh hưởng lớn"},
+  {w:"enthusiast", pos:"noun", ipa:"/ɪnˈθjuːziæst/", grp:"R", senses:[
+    {t:"noun", en:"a person who is very interested in a particular activity or subject", vi:"người đam mê, người hâm mộ", ex:"They originally appealed to a small following of <b>enthusiasts</b>."}],
+    fam:"<b>enthusiasm</b> (n) sự nhiệt tình · <b>enthusiastic</b> (adj) hăng hái"},
+  {w:"appeal", pos:"verb · noun", ipa:"/əˈpiːl/", grp:"R", senses:[
+    {t:"verb", en:"appeal to sb: to attract or interest somebody", vi:"hấp dẫn, thu hút (ai)", ex:"Graphic novels <b>appeal to</b> many teenagers."},
+    {t:"noun", en:"a serious request for help, money, etc.", vi:"lời kêu gọi", ex:"The school made an <b>appeal</b> for old books."}],
+    fam:"<b>appealing</b> (adj) hấp dẫn"},
+  {w:"literacy", pos:"noun", ipa:"/ˈlɪtərəsi/", grp:"R", senses:[
+    {t:"noun", en:"the ability to read and write", vi:"khả năng đọc viết", ex:"The main advantages are that they promote <b>literacy</b>."}],
+    fam:"<b>literate</b> (adj) biết đọc viết · <b>illiterate</b> (adj) mù chữ · <b>literature</b> (n) văn học"},
+  {w:"promote", pos:"verb", ipa:"/prəˈməʊt/", grp:"R", senses:[
+    {t:"verb", en:"to help something to happen or develop", vi:"thúc đẩy, khuyến khích", ex:"Graphic novels <b>promote</b> literacy."},
+    {t:"verb", en:"to advertise a product or event so that people know about it", vi:"quảng bá", ex:"The author is visiting the fair to <b>promote</b> her new book."},
+    {t:"verb", en:"to move somebody to a higher position in a job", vi:"thăng chức", ex:"She was <b>promoted</b> to manager last year."}],
+    fam:"<b>promotion</b> (n) sự thúc đẩy; khuyến mãi; sự thăng chức"},
+  {w:"motivate", pos:"verb", ipa:"/ˈməʊtɪveɪt/", grp:"R", senses:[
+    {t:"verb", en:"to make somebody want to do something, especially something that needs effort", vi:"thúc đẩy, tạo động lực", ex:"They attract and <b>motivate</b> young people to read."}],
+    fam:"<b>motivation</b> (n) động lực · <b>motivated</b> (adj) có động lực · <b>motivational</b> (adj) tạo động lực"},
+  {w:"reluctant", pos:"adjective", ipa:"/rɪˈlʌktənt/", grp:"R", senses:[
+    {t:"adj", en:"not wanting to do something", vi:"miễn cưỡng, không muốn", ex:"This is especially true with children who are <b>reluctant</b> to read."}],
+    fam:"<b>be reluctant to do sth</b> · <b>reluctantly</b> (adv) · <b>a reluctant reader</b> người ngại đọc"},
+  {w:"clue", pos:"noun", ipa:"/kluː/", grp:"R", senses:[
+    {t:"noun", en:"a piece of information that helps you find the answer to something", vi:"manh mối, gợi ý", ex:"The pictures provide <b>clues</b> to the meaning of the words."},
+    {t:"noun", en:"(not have a clue) to know nothing about something", vi:"(không biết gì cả)", ex:"I haven’t got a <b>clue</b> how to fix this."}],
+    fam:"<b>a clue to sth</b> manh mối về điều gì"},
+  {w:"acquire", pos:"verb", ipa:"/əˈkwaɪə(r)/", grp:"R", senses:[
+    {t:"verb", en:"to gain knowledge or a skill by learning", vi:"tiếp thu, đạt được (kiến thức, kỹ năng)", ex:"Language learners will <b>acquire</b> new vocabulary more quickly."},
+    {t:"verb", en:"to get or buy something", vi:"có được, mua lại", ex:"The museum <b>acquired</b> a famous painting."}],
+    fam:"<b>acquisition</b> (n) sự tiếp thu; sự mua lại · <b>language acquisition</b> sự thụ đắc ngôn ngữ"},
+  {w:"tool", pos:"noun", ipa:"/tuːl/", grp:"R", senses:[
+    {t:"noun", en:"something that helps you do a particular job or achieve something", vi:"công cụ, phương tiện", ex:"They can be useful <b>tools</b> for helping students examine history."},
+    {t:"noun", en:"an instrument that you hold in your hand to make or repair things", vi:"dụng cụ", ex:"My dad keeps his <b>tools</b> in the garage."}],
+    fam:"<b>a useful tool for (doing) sth</b>"},
+  {w:"regard as", pos:"verb", ipa:"/rɪˈɡɑːd æz/", grp:"R", senses:[
+    {t:"verb", en:"to think of somebody or something in a particular way", vi:"coi là, xem như", ex:"Graphic novels are too simple to be <b>regarded as</b> serious reading."}],
+    fam:"<b>regard A as B</b> · đồng nghĩa: <b>consider A (to be) B</b>, <b>see A as B</b>"},
+  {w:"valid", pos:"adjective", ipa:"/ˈvælɪd/", grp:"R", senses:[
+    {t:"adj", en:"based on good reasons; true or sensible", vi:"có cơ sở, hợp lý", ex:"The idea that graphic novels are too simple is no longer <b>valid</b>."},
+    {t:"adj", en:"that is legally or officially accepted for a period of time", vi:"có hiệu lực, hợp lệ", ex:"This ticket is <b>valid</b> for one day."}],
+    fam:"<b>invalid</b> (adj) không hợp lệ · <b>validity</b> (n)"},
+  {w:"sophisticated", pos:"adjective", ipa:"/səˈfɪstɪkeɪtɪd/", grp:"R", senses:[
+    {t:"adj", en:"complicated and advanced", vi:"phức tạp, tinh vi, nâng cao", ex:"They often contain more <b>sophisticated</b> vocabulary than traditional books."},
+    {t:"adj", en:"having a lot of experience of the world and knowing about fashion, culture, etc.", vi:"sành điệu, tinh tế", ex:"She is a <b>sophisticated</b> young woman."}],
+    fam:"Đồng nghĩa (nghĩa 1): <b>advanced</b>, <b>complex</b>"},
+  {w:"challenging", pos:"adjective", ipa:"/ˈtʃælɪndʒɪŋ/", grp:"R", senses:[
+    {t:"adj", en:"difficult in an interesting way that tests your ability", vi:"đầy thử thách, khó", ex:"Reading them helps students read more <b>challenging</b> works."}],
+    fam:"<b>challenge</b> (n/v) thử thách; thách thức"},
+
+  // ---------- KEY VOCABULARY (Part 2) ----------
+  {w:"raise", pos:"verb", ipa:"/reɪz/", grp:"K", senses:[
+    {t:"verb", en:"to increase the amount or level of something (needs an object)", vi:"tăng (cái gì)", ex:"When the college <b>raised</b> its fees, fewer students applied."},
+    {t:"verb", en:"to lift or move something to a higher position", vi:"giơ lên, nâng lên", ex:"Please <b>raise</b> your hand if you want to ask a question."},
+    {t:"verb", en:"to look after children until they are adults", vi:"nuôi dạy", ex:"She was <b>raised</b> by her grandparents."}],
+    fam:"raise – raised – raised · <b>raise money</b> quyên góp tiền · <b>raise your voice</b> nói to lên"},
+  {w:"rise", pos:"verb · noun", ipa:"/raɪz/", grp:"K", senses:[
+    {t:"verb", en:"to increase in amount or level (no object)", vi:"tăng lên", ex:"The number of visitors has <b>risen</b> by 20% this year."},
+    {t:"verb", en:"(the sun or moon) to appear above the horizon; to stand up", vi:"mọc (mặt trời); đứng dậy", ex:"We watched the sun as it <b>rose</b>. · He <b>rose</b> to shake my hand."},
+    {t:"noun", en:"an increase in an amount or level", vi:"sự tăng lên", ex:"There was a <b>rise</b> in book prices last year."}],
+    fam:"rise – rose – risen · /raɪz/ – /rəʊz/ – /ˈrɪzn/ · rất hay dùng trong <b>Writing Task 1</b>"},
+  {w:"brochure", pos:"noun", ipa:"/ˈbrəʊʃə(r)/", grp:"K", senses:[
+    {t:"noun", en:"a small magazine or book with pictures and information about a product or service", vi:"tờ/quyển giới thiệu, tờ quảng cáo", ex:"Could you remind me to pick up some <b>brochures</b> from the travel agency?"}],
+    fam:"<b>travel brochure</b> sách giới thiệu du lịch"},
+  {w:"pressure", pos:"noun", ipa:"/ˈpreʃə(r)/", grp:"K", senses:[
+    {t:"noun", en:"difficult demands that make you feel worried or stressed", vi:"áp lực", ex:"I’m under <b>pressure</b> as I have to write a 10,000 word essay by Monday."},
+    {t:"noun", en:"the force of pressing on something", vi:"áp suất, sức ép", ex:"The doctor checked my blood <b>pressure</b>."}],
+    fam:"<b>be under pressure</b> chịu áp lực · <b>put pressure on sb</b> gây áp lực lên ai"},
+  {w:"unemployment", pos:"noun", ipa:"/ˌʌnɪmˈplɔɪmənt/", grp:"K", senses:[
+    {t:"noun", en:"the situation of not having a job; the number of people without a job", vi:"tình trạng thất nghiệp", ex:"<b>Unemployment</b> rates rise as people leave school and look for work."}],
+    fam:"<b>unemployed</b> (adj) thất nghiệp · <b>employ</b> (v) thuê · <b>employment</b> (n) việc làm"},
+  {w:"online", pos:"adjective · adverb", ipa:"/ˌɒnˈlaɪn/", grp:"K", senses:[
+    {t:"adj/adv", en:"connected to or available through the internet", vi:"trực tuyến, trên mạng", ex:"You might find something <b>online</b> to help you. · We have <b>online</b> classes."}],
+    fam:"Trái nghĩa: <b>offline</b>"},
+  {w:"lecture", pos:"noun · verb", ipa:"/ˈlektʃə(r)/", grp:"K", senses:[
+    {t:"noun", en:"a talk to a group of people, especially students, about a subject", vi:"bài giảng", ex:"I’ve got to go to a <b>lecture</b> on economics this afternoon."},
+    {t:"verb", en:"to criticize somebody or tell them how to behave in a long, serious talk", vi:"lên lớp, giảng giải (trách móc)", ex:"My parents <b>lectured</b> me about coming home late."}],
+    fam:"<b>lecturer</b> (n) giảng viên · <b>a lecture on sth</b> bài giảng về…"},
+  {w:"outline", pos:"noun · verb", ipa:"/ˈaʊtlaɪn/", grp:"K", senses:[
+    {t:"noun", en:"a description of the main facts or points", vi:"bản tóm tắt, dàn ý", ex:"The speaker gave us a brief <b>outline</b> of the main points."},
+    {t:"noun", en:"the line around the edge of something that shows its shape", vi:"đường viền, đường nét", ex:"We could see the <b>outline</b> of the mountains."},
+    {t:"verb", en:"to give a description of the main facts", vi:"phác thảo, tóm tắt", ex:"Please <b>outline</b> your plan in two minutes."}],
+    fam:"<b>a brief outline of sth</b> · <b>essay outline</b> dàn ý bài luận"},
+  {w:"dramatically", pos:"adverb", ipa:"/drəˈmætɪkli/", grp:"K", senses:[
+    {t:"adv", en:"suddenly and by a large amount", vi:"một cách đáng kể, mạnh mẽ", ex:"The amount of college work has increased <b>dramatically</b>."},
+    {t:"adv", en:"in a way that is exciting or like a play", vi:"một cách kịch tính", ex:"She paused <b>dramatically</b> before announcing the winner."}],
+    fam:"<b>dramatic</b> (adj) · <b>drama</b> (n) · <b>increase / rise / fall dramatically</b>"},
+  {w:"illiterate", pos:"adjective", ipa:"/ɪˈlɪtərət/", grp:"K", senses:[
+    {t:"adj", en:"not able to read or write", vi:"mù chữ", ex:"Almost 5% of the adult population is <b>illiterate</b>."},
+    {t:"adj", en:"knowing very little about a particular subject", vi:"không biết gì về (một lĩnh vực)", ex:"My grandmother is computer <b>illiterate</b>."}],
+    fam:"Trái nghĩa: <b>literate</b> · <b>illiteracy</b> (n) nạn mù chữ"},
+  {w:"progress", pos:"noun · verb", ipa:"n /ˈprəʊɡres/ · v /prəˈɡres/", grp:"K", senses:[
+    {t:"noun", en:"the process of improving or developing", vi:"sự tiến bộ, tiến triển", ex:"Have you managed to make any <b>progress</b> with your essay?"},
+    {t:"verb", en:"to improve or develop over a period of time", vi:"tiến bộ, tiến triển", ex:"Your English is <b>progressing</b> well."}],
+    fam:"Danh từ <b>không đếm được</b>: make progress (không nói <i>a progress</i>)"},
+  {w:"feedback", pos:"noun", ipa:"/ˈfiːdbæk/", grp:"K", senses:[
+    {t:"noun", en:"comments about how good or useful something is", vi:"phản hồi, nhận xét", ex:"Have you had any <b>feedback</b> from your tutor on the essay?"}],
+    fam:"Không đếm được: <b>some / any feedback</b> · <b>feedback on sth</b> · <b>give feedback</b>"}
+];
+
+/* =========================== ANSWER KEY =========================== */
+/* a: đáp án (dùng | cho nhiều đáp án được chấp nhận) · show: hiển thị · ns: bỏ qua khoảng trắng · pair: cặp không theo thứ tự */
+const KEY = {
+  // ----- LISTENING · Exercise 1 -----
+  LP1:{n:"1",g:"Exercise 1 · Pre-listening",a:"a",exp:`Last name (họ) là <b>một từ</b>; trong Section 1, họ thường được <b>đánh vần</b> từng chữ cái.`},
+  LP2:{n:"2",a:"c",exp:`Địa chỉ = <b>số nhà + tên đường</b> (ví dụ 14 Rose Hill), vì "Wallington, Oxford" đã có sẵn.`},
+  LP3:{n:"3",a:"e",exp:`Postcode ở Anh gồm <b>cả chữ và số</b>, ví dụ OX13 3NJ.`},
+  LP4:{n:"4",a:"b",exp:`Số điện thoại nhà → <b>chỉ có số</b>.`},
+  LP5:{n:"5",a:"a",exp:`Đây là <b>tên loại số điện thoại</b>, đối chiếu với "Home" ở trên → một từ (Work / Mobile).`},
+  LP6:{n:"6",a:"b",exp:`Có "p.m." phía sau → cần <b>giờ</b>, tức là một con số.`},
+  LP7:{n:"7",a:"d",exp:`Có "7th" phía sau → thiếu <b>thứ và tháng</b> (Saturday May) → hai từ.`},
+  // ----- LISTENING · Exercise 2 -----
+  L1:{n:"1",g:"Exercise 2 · Questions 1–7",a:"Wallace",ev:1,exp:`Angus đánh vần <i>"W-A-L-L-A-C-E"</i> và nhấn mạnh <i>"double L"</i>. Chú ý chính tả: <b>hai chữ L</b>.`},
+  L2:{n:"2",a:"14 Rose Hill",ev:1,exp:`<i>"14 Rose Hill … 'rose', like the flower"</i>. Viết đủ số nhà và tên đường (số + 2 từ).`},
+  L3:{n:"3",a:"OX13 3NJ",ns:1,ev:1,exp:`Bẫy: người tư vấn nghe nhầm thành <i>"OX30, 3MJ"</i>. Angus sửa lại: <i>"OX13, and it's N for November, not M for Mike"</i>. Luôn nghe đến khi thông tin được xác nhận.`},
+  L4:{n:"4",a:"0872 344 9162",ns:1,ev:1,exp:`<i>"It's 0872 344 9162 … That's my home number."</i> Số 0872 298 1191 là số ở chỗ làm (đã in sẵn trên form).`},
+  L5:{n:"5",a:"Work|work number",show:"Work",ev:1,exp:`<i>"I can be contacted at work, on 0872 298 1191"</i> → nhãn là <b>Work</b>.`},
+  L6:{n:"6",a:"5.30|5:30|5.30 pm|5:30 pm|half past five|five thirty",show:"5.30",ev:1,exp:`<i>"from 9 in the morning until 5.30 in the evening"</i>. Cần viết đúng <b>5.30</b>, không phải 5 hay 6.`},
+  L7:{n:"7",a:"Saturday May|May|Saturday, May",show:"Saturday May",ev:1,exp:`<i>"Two for Saturday May 7th"</i>. Thứ và tháng phải <b>viết hoa</b>. Viết "May" cũng được chấp nhận.`},
+  // ----- LISTENING · Questions 8–12 -----
+  L8:{n:"8",g:"Questions 8–12 · Multiple choice",a:"B",ev:1,exp:`Email có được nhắc đến nhưng phải tự in. Angus chọn <i>"24 Hour Speedmail"</i> — <i>"we send them to you by mail"</i> = <b>by post</b>. Tin nhắn (text message) chỉ để báo vé đang được gửi → C sai.`},
+  L9:{n:"9",a:"A",ev:1,exp:`<i>"she's got a new novel which just came out, so she'll be talking about that"</i> = her latest book. B sai: bà đọc trích đoạn từ sách <b>mới</b>; sách năm ngoái chỉ là phần hỏi đáp. C sai: "ideas" chỉ nhắc đến chuyện bà bị cho là sao chép ý tưởng.`},
+  L10:{n:"10",a:"A",ev:1,exp:`<i>"you can only get them in advance, by filling in a form on our website"</i> = reserve online before he goes. B sai: chỉ <b>nhận</b> vé ở văn phòng, và vé miễn phí. C sai: họ sẽ gửi <b>thông tin</b>, không phải form.`},
+  L11:{n:"11",a:"C",ev:1,exp:`Hỏi có lái xe không → <i>"Probably not"</i> (A sai). Ga tàu điện ngầm Dukes Court ở gần → <i>"that's probably my best option"</i> = <b>public transport</b>. B sai: chỉ đi bộ ngắn từ ga, không đi bộ cả quãng đường.`},
+  L12:{n:"12",a:"B",ev:1,exp:`<i>"unless you're prepared to spend a fortune on a sandwich"</i> = rất đắt. A sai: chỉ <i>"generally OK"</i>. C sai: ngược lại — quán ở các phố gần đó <b>tốt hơn</b>.`},
+
+  // ----- VOCABULARY · Exercise 1 -----
+  V1_1:{n:"1",g:"Exercise 1 · Raise or rise?",a:"risen",exp:`Không có tân ngữ; "by 20%" chỉ mức tăng → <b>rise</b> (has risen).`},
+  V1_2:{n:"2",a:"raised",exp:`Có tân ngữ "its fees" → <b>raise</b>.`},
+  V1_3:{n:"3",a:"raise",exp:`Có tân ngữ "my salary" → <b>raise</b>.`},
+  V1_4:{n:"4",a:"rose",exp:`Gió tự mạnh lên, không có tân ngữ → <b>rise</b>, quá khứ là <b>rose</b>.`},
+  // ----- VOCABULARY · Exercise 2 -----
+  V2_2:{n:"2",g:"Exercise 2 · Correct form",a:"risen",exp:`have + V3, không có tân ngữ → <b>risen</b>.`},
+  V2_3:{n:"3",a:"raise",exp:`<b>raise your hand</b> = giơ tay (có tân ngữ "your hand").`},
+  V2_4:{n:"4",a:"rose",exp:`Mặt trời mọc — không có tân ngữ, thì quá khứ (sat, watched) → <b>rose</b>.`},
+  V2_5:{n:"5",a:"rising",exp:`are + V-ing: xu hướng đang diễn ra → <b>rising</b>.`},
+  V2_6:{n:"6",a:"raised",exp:`Có tân ngữ "taxes", thì quá khứ (worried) → <b>raised</b>.`},
+  V2_7:{n:"7",a:"rose",exp:`<b>rose</b> = đứng dậy (trang trọng), thì quá khứ.`},
+  V2_8:{n:"8",a:"rising",exp:`was + V-ing (quá khứ tiếp diễn), không có tân ngữ → <b>rising</b>.`},
+  V2_9:{n:"9",a:"raise",exp:`<b>raise my voice</b> = nói to lên (có tân ngữ).`},
+  V2_10:{n:"10",a:"raise",exp:`to <b>raise</b> the level of literacy — có tân ngữ "the level".`},
+  // ----- VOCABULARY · Exercise 3 -----
+  V3_2:{n:"2",g:"Exercise 3 · Key vocabulary",a:"pressure",exp:`<b>be under pressure</b> = chịu áp lực.`},
+  V3_3:{n:"3",a:"unemployment",exp:`<b>unemployment rates</b> = tỉ lệ thất nghiệp.`},
+  V3_4:{n:"4",a:"online",exp:`<b>find something online</b> = tìm trên mạng.`},
+  V3_5:{n:"5",a:"lecture",exp:`<b>a lecture on economics</b> = bài giảng về kinh tế.`},
+  V3_6:{n:"6",a:"outline",exp:`<b>a brief outline of the main points</b> = tóm tắt ngắn các ý chính.`},
+  V3_7:{n:"7",a:"dramatically",exp:`<b>increase dramatically</b> = tăng mạnh (trạng từ bổ nghĩa cho động từ).`},
+  V3_8:{n:"8",a:"illiterate",exp:`B giải thích: "Everybody should be able to read and write" → <b>illiterate</b> = mù chữ.`},
+  V3_9:{n:"9",a:"progress",exp:`<b>make progress with</b> = có tiến triển (progress là danh từ không đếm được).`},
+  V3_10:{n:"10",a:"feedback",exp:`<b>feedback from</b> your tutor <b>on</b> the essay = nhận xét của giảng viên về bài luận.`},
+
+  // ----- READING -----
+  R0:{n:"1",g:"Exercise 1 · Prediction",a:"a",exp:`Subheading: <i>"People who think … should think again"</i> → tác giả cho rằng graphic novels là <b>điều tốt</b>. Đoạn D bắt đầu bằng <i>However</i> và các đoạn D–H đều nói về lợi ích.`},
+  RM1:{n:"1",g:"Exercise 2 · Matching information",a:"C",ev:1,exp:`negative attitudes ↔ <i>"a bad influence"</i>, <i>"not 'real' books"</i>. Không chọn H: H nhắc lại ý tiêu cực để <b>bác bỏ</b> nó.`},
+  RM2:{n:"2",a:"G",ev:1,exp:`a variety of school subjects ↔ <i>"English, social studies and art"</i>.`},
+  RM3:{n:"3",a:"F",ev:1,exp:`visual element ↔ <i>"the pictures"</i>; speeds up learning ↔ <i>"acquire new vocabulary more quickly"</i>. Đoạn E cũng nói về tranh nhưng là tranh <b>thu hút</b> người đọc.`},
+  RM4:{n:"4",a:"B",ev:1,exp:`modern definition ↔ <i>"is now generally used to describe"</i>. Không chọn A: đó là định nghĩa từ <b>năm 1978</b>.`},
+  RM5:{n:"5",a:"D",ev:1,exp:`as good as any other method ↔ <i>"on the same level as novels, films or audio books"</i>.`},
+  RM6:{n:"6",a:"H",ev:1,exp:`advanced words ↔ <i>"more sophisticated vocabulary"</i>.`},
+  RM7:{n:"7",a:"B",ev:1,exp:`historical use of pictures ↔ <i>"for centuries … cave drawings, hieroglyphics and medieval tapestries"</i>. Đoạn B được dùng <b>2 lần</b> (NB).`},
+  RU1:{n:"1",g:"Exercise 3 · Understanding the questions",a:"D",ev:1,exp:`D nêu 2 lợi ích chính: <i>"promote literacy"</i> và <i>"attract and motivate young people to read"</i> — đúng 2 dòng của bảng.`},
+  RU2:{n:"1",a:"E|F",pair:"RU3",show:"E",ev:1,exp:`E nói về <b>motivation</b> (reluctant readers).`},
+  RU3:{n:"1",a:"E|F",pair:"RU2",show:"F",ev:1,exp:`F nói về <b>language learners</b>. (E và F có thể chọn theo thứ tự bất kỳ.)`},
+  RU4:{n:"2",a:"Two",exp:`NO MORE THAN TWO WORDS → tối đa <b>hai từ</b>.`},
+  RU5:{n:"3",a:"No",exp:`Đề yêu cầu <i>"from the passage"</i> → phải chép đúng từ trong bài, đúng chính tả.`},
+  RT7:{n:"7",g:"Exercise 4 · Table completion",a:"reluctant",ev:1,exp:`<i>"children who are usually reluctant to read"</i> → <b>reluctant</b> readers. "boys" chỉ là ví dụ của nhóm này.`},
+  RT8:{n:"8",a:"colourful pictures|pictures|colorful pictures",show:"(colourful) pictures",ev:1,exp:`<i>"The colourful pictures attract them"</i> → câu bị động "They are attracted by …".`},
+  RT9:{n:"9",a:"story",ev:1,exp:`<i>"find out what the story is about"</i> → what happens in the <b>story</b>.`},
+  RT10:{n:"10",a:"reading skills",ev:1,exp:`<i>"problems improving their reading skills"</i>. Sau "a student's" cần một danh từ.`},
+  RT11:{n:"11",a:"language|foreign language",show:"(foreign) language",ev:1,exp:`<i>"students who are learning a foreign language"</i>, <i>"Language learners"</i>.`},
+  RT12:{n:"12",a:"clues",ev:1,exp:`<i>"the pictures provide clues to the meaning of the words"</i> → visual <b>clues</b>.`},
+  RT13:{n:"13",a:"vocabulary",ev:1,exp:`<i>"acquire new vocabulary more quickly"</i> → a larger <b>vocabulary</b>. Không viết "new vocabulary" vì đã có "larger".`}
+};
+
+const SECTIONS = {listening:"L", practice:"V", reading:"R"};
+const SEC_NAME = {listening:"Listening", practice:"Vocabulary", reading:"Reading"};
+const ids = sec => Object.keys(KEY).filter(q => q[0] === SECTIONS[sec]);
+
+/* =========================== STATE =========================== */
+let state = {cand:"", ans:{}, sub:{}, known:{}, tab:"vocab"};
+try { const s = JSON.parse(localStorage.getItem(STORE) || "null"); if (s) state = Object.assign(state, s); } catch(e) {}
+function save(){ try { localStorage.setItem(STORE, JSON.stringify(state)); } catch(e) {} }
+
+/* =========================== HELPERS =========================== */
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const strip = s => s.replace(/<[^>]+>/g, "");
+const norm = s => String(s).toLowerCase().replace(/[’‘`]/g,"'").replace(/\s+/g," ").replace(/[.,;:!?]+$/,"").trim();
+const nospace = s => norm(s).replace(/[\s\-]/g,"");
+const show = q => KEY[q].show || KEY[q].a.split("|")[0];
+let toastT;
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove("show"),2600); }
+
+function getVal(q){
+  const r = document.querySelector(`input[type=radio][name="${q}"]:checked`);
+  if (r) return r.value;
+  const el = document.getElementById("in-"+q);
+  return el ? el.value.trim() : "";
+}
+function isCorrect(q){
+  const k = KEY[q], v = getVal(q);
+  if (!v) return false;
+  const alts = k.a.split("|");
+  if (k.pair) { return alts.includes(v) && v !== getVal(k.pair); }
+  if (k.ns) return alts.some(a => nospace(a) === nospace(v));
+  return alts.some(a => norm(a) === norm(v));
+}
+
+/* =========================== BUILD INPUTS =========================== */
+$$(".gap[data-q]").forEach(g => {
+  const q = g.dataset.q; let el;
+  if (g.dataset.opts) {
+    el = document.createElement("select");
+    el.innerHTML = '<option value=""></option>' + g.dataset.opts.split(",").map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join("");
+  } else {
+    el = document.createElement("input");
+    el.type = "text"; el.autocomplete = "off"; el.spellcheck = false;
+    el.setAttribute("autocapitalize","off"); el.setAttribute("autocorrect","off");
+  }
+  el.id = "in-"+q;
+  el.setAttribute("aria-label", "Question " + KEY[q].n);
+  if (!g.hasAttribute("data-nonum")) {
+    const num = document.createElement("span"); num.className = "qn"; num.textContent = KEY[q].n; g.appendChild(num);
+  }
+  g.appendChild(el);
+  if (g.dataset.max) { const w = document.createElement("span"); w.className = "wl"; w.textContent = "Quá " + g.dataset.max + " từ!"; g.appendChild(w); }
+  el.addEventListener("input", () => onInput(q));
+  el.addEventListener("change", () => onInput(q));
+});
+$$(".choice[data-q]").forEach(c => {
+  const q = c.dataset.q;
+  c.innerHTML = c.dataset.opts.split(",").map(o => `<label class="pill"><input type="radio" name="${q}" value="${esc(o)}"><span>${esc(o)}</span></label>`).join("<span class='muted'>/</span>");
+});
+$$('input[type=radio]').forEach(r => r.addEventListener("change", () => onInput(r.name)));
+
+function onInput(q){
+  state.ans[q] = getVal(q); save(); progress();
+  const g = document.querySelector(`.gap[data-q="${q}"]`);
+  if (g && g.dataset.max) {
+    const n = state.ans[q] ? state.ans[q].split(/\s+/).length : 0;
+    g.classList.toggle("over", n > +g.dataset.max);
+  }
+}
+function restore(){
+  Object.keys(KEY).forEach(q => {
+    const v = state.ans[q]; if (!v) return;
+    const r = document.querySelector(`input[type=radio][name="${q}"][value="${CSS.escape(v)}"]`);
+    if (r) r.checked = true;
+    const el = document.getElementById("in-"+q); if (el) el.value = v;
+  });
+}
+function progress(){
+  const all = Object.keys(KEY), done = all.filter(q => getVal(q)).length;
+  $("#progTxt").textContent = done + "/" + all.length;
+  $("#progBar").style.width = (done/all.length*100) + "%";
+}
+
+/* =========================== SUBMIT & FEEDBACK =========================== */
+function boxOf(q){ return document.querySelector(`.gap[data-q="${q}"], .choice[data-q="${q}"], .mcq[data-q="${q}"]`); }
+
+function mark(q, keyOnly){
+  const box = boxOf(q); if (!box) return;
+  const ok = !keyOnly && isCorrect(q);
+  box.classList.remove("is-ok","is-bad","is-key");
+  box.classList.add(keyOnly ? "is-key" : ok ? "is-ok" : "is-bad");
+  box.querySelector(".fb")?.remove();
+  if (box.classList.contains("mcq")) {
+    const correct = KEY[q].a;
+    $$("label", box).forEach(l => {
+      const inp = $("input", l); l.classList.remove("correct","wrong");
+      if (inp.value === correct) l.classList.add("correct");
+      else if (inp.checked && !keyOnly) l.classList.add("wrong");
+    });
+  } else {
+    const fb = document.createElement("span"); fb.className = "fb";
+    fb.textContent = keyOnly ? "Đáp án: " + show(q) : ok ? "✓" : "✗ " + show(q);
+    box.appendChild(fb);
+  }
+}
+
+function lock(sec){
+  ids(sec).forEach(q => {
+    $$(`input[name="${q}"]`).forEach(i => i.disabled = true);
+    const el = document.getElementById("in-"+q); if (el) el.disabled = true;
+  });
+  const b = document.querySelector(`[data-submit="${sec}"]`);
+  b.disabled = true; b.textContent = "Đã nộp";
+}
+
+function score(sec){ const list = ids(sec); return [list.filter(isCorrect).length, list.length]; }
+
+function renderExplain(sec, keyOnly){
+  const box = $("#exp-"+sec);
+  let html = `<span class="eyebrow">Answer key</span><h3>Đáp án & giải thích · ${SEC_NAME[sec]}</h3><ol class="explist">`;
+  ids(sec).forEach(q => {
+    const k = KEY[q], v = getVal(q), ok = isCorrect(q);
+    if (k.g) html += `</ol><div class="expgrp">${k.g}</div><ol class="explist">`;
+    const cls = keyOnly ? "key" : ok ? "ok" : "bad";
+    const given = keyOnly ? "" : ` <span class="given">· Em ${v ? "trả lời: " + esc(v) : "chưa trả lời"} ${ok ? "✓" : "✗"}</span>`;
+    const btn = k.ev ? `<button class="link-btn" data-goto="${q}">${q[0]==="L" ? "Xem trong transcript →" : "Xem trong bài đọc →"}</button>` : "";
+    html += `<li class="${cls}"><span class="qn">${k.n}</span><div><div class="ans-line">Đáp án: <b>${esc(show(q))}</b>${given}</div><div class="exp">${k.exp}</div>${btn}</div></li>`;
+  });
+  html += "</ol>";
+  box.innerHTML = html.replace(/<ol class="explist"><\/ol>/g, "");
+  box.classList.add("show");
+}
+
+function renderKey(sec, open){
+  const el = $("#key-"+sec);
+  if (!open) { el.innerHTML = `<div class="locked" style="min-height:90px"><div>Nộp phần <b>${SEC_NAME[sec]}</b> để xem đáp án.</div></div>`; return; }
+  let rows = "";
+  ids(sec).forEach(q => {
+    const k = KEY[q];
+    if (k.g) rows += `<tr class="sub"><td colspan="2">${k.g}</td></tr>`;
+    rows += `<tr><td>${k.n}</td><td>${esc(q==="RU2" ? "E, F (any order)" : q==="RU3" ? "" : show(q))}</td></tr>`;
+  });
+  el.innerHTML = `<table class="ktable">${rows.replace(/<tr><td>1<\/td><td><\/td><\/tr>/,"")}</table>`;
+}
+
+function unlockTranscript(){
+  const t = $("#transcript");
+  if (t.dataset.open) return;
+  t.innerHTML = ""; t.appendChild($("#tpl-transcript").content.cloneNode(true)); t.dataset.open = "1";
+}
+
+function reveal(sec){
+  const keyOnly = TEACHER && !state.sub[sec];
+  ids(sec).forEach(q => mark(q, keyOnly));
+  if (!TEACHER || state.sub[sec]) lock(sec);
+  renderExplain(sec, keyOnly);
+  renderKey(sec, true);
+  if (!keyOnly) {
+    const [c, t] = score(sec); const s = $("#score-"+sec);
+    s.textContent = `Kết quả: ${c}/${t}`; s.classList.add("show");
+    $(`[data-dot="${sec}"]`).classList.add("done");
+  }
+  if (sec === "listening") unlockTranscript();
+  if (sec === "reading") $("#passage").classList.add("show-ev");
+  summary();
+}
+
+function summary(){
+  const parts = Object.keys(SECTIONS).filter(s => state.sub[s]).map(s => { const [c,t] = score(s); return `${SEC_NAME[s]} <b>${c}/${t}</b>`; });
+  $("#sum").innerHTML = parts.length ? "Kết quả: " + parts.join(" · ") : "Chưa nộp phần nào. Nộp từng phần để xem đáp án.";
+}
+
+$$("[data-submit]").forEach(b => b.addEventListener("click", () => {
+  const sec = b.dataset.submit;
+  const blank = ids(sec).filter(q => !getVal(q)).length;
+  modal("Nộp phần " + SEC_NAME[sec] + "?",
+    (blank ? `<p>Em còn <b>${blank}</b> câu chưa trả lời.</p>` : `<p>Em đã trả lời tất cả các câu.</p>`) +
+    `<p class="muted">Sau khi nộp, em sẽ thấy đáp án và không sửa được bài nữa.</p>`,
+    () => { state.sub[sec] = true; save(); reveal(sec); toast("Đã nộp phần " + SEC_NAME[sec]); $("#exp-"+sec).scrollIntoView({behavior:"smooth", block:"start"}); });
+}));
+
+/* evidence: jump to passage / transcript */
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-goto]"); if (!b) return;
+  const q = b.dataset.goto;
+  const targets = $$(`[data-ev~="${q}"]`);
+  if (!targets.length) { toast("Hãy nộp phần Listening để mở transcript."); return; }
+  const panel = targets[0].closest(".panel"); openTab(panel.id.replace("tab-",""));
+  setTimeout(() => {
+    targets[0].scrollIntoView({behavior:"smooth", block:"center"});
+    targets.forEach(t => { t.classList.remove("flash"); void t.offsetWidth; t.classList.add("flash"); });
+  }, 80);
+});
+
+/* =========================== MODAL =========================== */
+let mOk = null;
+function modal(title, body, onOk){
+  $("#mCancel").style.display = "";
+  $("#mTitle").textContent = title; $("#mBody").innerHTML = body; mOk = onOk; $("#modal").hidden = false; $("#mOk").focus();
+}
+$("#mCancel").onclick = () => { $("#modal").hidden = true; };
+$("#mOk").onclick = () => { $("#modal").hidden = true; if (mOk) mOk(); };
+$("#modal").addEventListener("click", e => { if (e.target.id === "modal") $("#modal").hidden = true; });
+document.addEventListener("keydown", e => { if (e.key === "Escape") $("#modal").hidden = true; });
+
+/* =========================== TABS =========================== */
+function openTab(name){
+  $$(".tab").forEach(t => t.classList.toggle("on", t.dataset.tab === name));
+  $$(".panel").forEach(p => p.classList.toggle("on", p.id === "tab-"+name));
+  state.tab = name; save();
+}
+$$(".tab").forEach(t => t.addEventListener("click", () => { openTab(t.dataset.tab); window.scrollTo({top: $(".top").offsetHeight, behavior:"smooth"}); }));
+
+/* =========================== SPEECH =========================== */
+let accent = "en-GB", rate = 0.9, voices = [];
+const canSpeak = "speechSynthesis" in window;
+function loadVoices(){ if (canSpeak) voices = speechSynthesis.getVoices(); }
+if (canSpeak) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+function pickVoice(){
+  const pref = voices.filter(v => v.lang.replace("_","-") === accent);
+  const good = pref.find(v => /google|natural|neural|daniel|serena|kate|samantha|aria|libby|sonia|jenny/i.test(v.name));
+  return good || pref[0] || voices.find(v => v.lang.startsWith("en")) || null;
+}
+let speakingBtn = null;
+function say(text, btn){
+  if (!canSpeak) { toast("Trình duyệt không hỗ trợ đọc. Hãy mở link Oxford để nghe."); return; }
+  speechSynthesis.cancel();
+  speakingBtn?.classList.remove("playing");
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = accent; u.rate = rate; const v = pickVoice(); if (v) u.voice = v;
+  if (btn) { speakingBtn = btn; btn.classList.add("playing"); u.onend = u.onerror = () => btn.classList.remove("playing"); }
+  speechSynthesis.speak(u);
+}
+const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+$$("#accentSeg button").forEach(b => b.onclick = () => { accent = b.dataset.accent; $$("#accentSeg button").forEach(x => x.classList.toggle("on", x === b)); });
+$$("#rateSeg button").forEach(b => b.onclick = () => { rate = +b.dataset.rate; $$("#rateSeg button").forEach(x => x.classList.toggle("on", x === b)); });
+
+/* =========================== VOCAB LIST =========================== */
+const OX = w => "https://www.oxfordlearnersdictionaries.com/search/english/?q=" + encodeURIComponent(w);
+const NAME = {L:"Listening", R:"Reading", K:"Key vocab"};
+function renderVocab(){
+  $("#vgrid").innerHTML = VOCAB.map((v, i) => `
+    <article class="vcard${state.known[v.w] ? " known" : ""}" data-grp="${v.grp}" data-i="${i}">
+      <span class="src ${v.grp}">${NAME[v.grp]}</span>
+      <div class="vhead">
+        <button class="say" data-say="${esc(v.w)}" aria-label="Nghe phát âm ${esc(v.w)}">${ICON}</button>
+        <div><h3 class="w">${esc(v.w)}</h3><div class="pos">${esc(v.pos)}</div></div>
+      </div>
+      <div class="ipa">${esc(v.ipa)}</div>
+      <ol class="senses">${v.senses.map(s => `
+        <li><p class="en"><span class="tag">${esc(s.t)}</span>${esc(s.en)}</p>
+        <p class="vi">${esc(s.vi)}</p>
+        <p class="ex"><button class="say sm" data-say="${esc(strip(s.ex))}" aria-label="Nghe câu ví dụ">${ICON}</button><i>${s.ex}</i></p></li>`).join("")}
+      </ol>
+      ${v.fam ? `<div class="fam">${v.fam}</div>` : ""}
+      <div class="vfoot">
+        <a href="${OX(v.w)}" target="_blank" rel="noopener">Oxford Learner’s Dictionary ↗</a>
+        <label><input type="checkbox" data-known="${esc(v.w)}"${state.known[v.w] ? " checked" : ""}> Đã thuộc</label>
+      </div>
+    </article>`).join("");
+  knownCount();
+}
+function knownCount(){ const n = VOCAB.filter(v => state.known[v.w]).length; $("#knownCount").textContent = `Đã thuộc ${n}/${VOCAB.length}`; }
+let filter = "all";
+function applyFilter(){
+  const term = norm($("#vsearch").value);
+  let shown = 0;
+  $$(".vcard").forEach(c => {
+    const v = VOCAB[+c.dataset.i];
+    const hay = norm(v.w + " " + v.senses.map(s => s.en + " " + s.vi).join(" "));
+    const vis = (filter === "all" || v.grp === filter) && (!term || hay.includes(term));
+    c.style.display = vis ? "" : "none"; if (vis) shown++;
+  });
+  $("#vempty")?.remove();
+  if (!shown) $("#vgrid").insertAdjacentHTML("afterend", '<p class="empty" id="vempty">Không tìm thấy từ nào.</p>');
+}
+$$(".chip").forEach(c => c.onclick = () => { filter = c.dataset.filter; $$(".chip").forEach(x => x.classList.toggle("on", x === c)); applyFilter(); });
+$("#vsearch").addEventListener("input", applyFilter);
+$("#hideVi").addEventListener("change", e => $("#tab-vocab").classList.toggle("hide-vi", e.target.checked));
+document.addEventListener("click", e => {
+  const s = e.target.closest("[data-say]"); if (s) { say(s.dataset.say, s); return; }
+  const vi = e.target.closest(".hide-vi .vi"); if (vi) vi.classList.toggle("peek");
+});
+document.addEventListener("change", e => {
+  const k = e.target.closest("[data-known]"); if (!k) return;
+  state.known[k.dataset.known] = k.checked; if (!k.checked) delete state.known[k.dataset.known];
+  k.closest(".vcard").classList.toggle("known", k.checked); save(); knownCount();
+});
+
+/* =========================== AUDIO =========================== */
+$$("[data-audio]").forEach(p => {
+  const key = p.dataset.audio, label = key === "t16" ? "Track 16" : "Track 17";
+  p.innerHTML = `<span class="tl">${label}</span><audio controls preload="none" src="${esc(AUDIO[key] || "")}"></audio>
+    <span class="ctl"><button class="btn-s" data-skip="-5">−5s</button><button class="btn-s" data-skip="5">+5s</button>
+    <select aria-label="Tốc độ"><option value="1">1×</option><option value="0.85">0.85×</option><option value="0.75">0.75×</option></select></span>
+    <div class="miss">Chưa tải được file audio. Cô sẽ cập nhật sớm — em có thể làm Exercise 1 trước.</div>`;
+  const a = $("audio", p);
+  if (!AUDIO[key]) p.classList.add("err");
+  a.addEventListener("error", () => p.classList.add("err"));
+  a.addEventListener("loadeddata", () => p.classList.remove("err"));
+  $$("[data-skip]", p).forEach(b => b.onclick = () => { a.currentTime = Math.max(0, a.currentTime + +b.dataset.skip); });
+  $("select", p).onchange = e => { a.playbackRate = +e.target.value; };
+  a.addEventListener("play", () => $$("audio").forEach(o => { if (o !== a) o.pause(); }));
+});
+
+/* =========================== HIGHLIGHT (reading) =========================== */
+const hlBtn = $("#hlBtn"), passage = $("#passage");
+function showHl(){
+  const sel = getSelection();
+  if (!sel.rangeCount || sel.isCollapsed || !passage.contains(sel.anchorNode) || !passage.contains(sel.focusNode)) { hlBtn.style.display = "none"; return; }
+  const r = sel.getRangeAt(0).getBoundingClientRect();
+  hlBtn.style.left = (r.left + window.scrollX + r.width/2 - 40) + "px";
+  hlBtn.style.top = (r.top + window.scrollY - 40) + "px";
+  hlBtn.style.display = "block";
+}
+passage.addEventListener("mouseup", () => setTimeout(showHl, 10));
+passage.addEventListener("touchend", () => setTimeout(showHl, 250));
+document.addEventListener("mousedown", e => { if (e.target !== hlBtn) hlBtn.style.display = "none"; });
+hlBtn.addEventListener("mousedown", e => e.preventDefault());
+hlBtn.addEventListener("click", () => {
+  const sel = getSelection();
+  try { const m = document.createElement("mark"); m.className = "hl"; sel.getRangeAt(0).surroundContents(m); }
+  catch(e) { toast("Hãy chọn một đoạn ngắn hơn (trong cùng một cụm từ)."); }
+  sel.removeAllRanges(); hlBtn.style.display = "none";
+});
+passage.addEventListener("click", e => { const m = e.target.closest("mark.hl"); if (m) m.replaceWith(...m.childNodes); });
+$("#clearHl").onclick = () => $$("mark.hl", passage).forEach(m => m.replaceWith(...m.childNodes));
+
+/* =========================== REPORT / RESET =========================== */
+$("#cand").value = state.cand;
+$("#cand").addEventListener("input", e => { state.cand = e.target.value; save(); });
+
+const stamp = d => `${d.toLocaleDateString("vi-VN")} ${d.toLocaleTimeString("vi-VN",{hour:"2-digit",minute:"2-digit"})}`;
+const secResult = sec => state.sub[sec] ? score(sec).join("/") : "Chưa nộp";
+const knownTxt = () => `${VOCAB.filter(v => state.known[v.w]).length}/${VOCAB.length}`;
+
+function sectionDetail(sec){
+  let out = "";
+  ids(sec).forEach(q => {
+    const k = KEY[q]; if (k.g) out += `-- ${k.g}\n`;
+    const v = getVal(q) || "(trống)";
+    out += state.sub[sec] ? `${k.n}. ${v} ${isCorrect(q) ? "✓" : "✗ (đáp án: " + show(q) + ")"}\n` : `${k.n}. ${v}\n`;
+  });
+  return out.trim();
+}
+function buildReport(){
+  let out = `IELTS HOMEWORK · Unit 7 · Book Fair & Graphic Novels\nHọ tên: ${state.cand}\nNgày: ${stamp(new Date())}\n`;
+  out += `Từ vựng đã thuộc: ${knownTxt()}\n`;
+  Object.keys(SECTIONS).forEach(sec => { out += `\n=== ${SEC_NAME[sec].toUpperCase()} · ${secResult(sec)} ===\n${sectionDetail(sec)}\n`; });
+  return out;
+}
+function needName(){
+  if (state.cand.trim()) return false;
+  toast("Em hãy nhập họ tên ở đầu trang trước nhé.");
+  window.scrollTo({top:0, behavior:"smooth"}); $("#cand").focus();
+  return true;
+}
+function copyReport(){
+  const out = buildReport();
+  const done = () => toast("Đã copy! Dán (Ctrl+V) vào tin nhắn gửi cô nhé.");
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(out).then(done, () => fallbackCopy(out, done));
+  else fallbackCopy(out, done);
+}
+$("#copyBtn").onclick = () => { if (!needName()) copyReport(); };
+
+/* ----- Gửi bài qua email (FormSubmit) ----- */
+function sentNote(){
+  $("#sentNote").textContent = state.sentAt ? `Đã gửi cho cô lúc ${state.sentAt}` : "";
+}
+$("#sendBtn").onclick = () => {
+  if (needName()) return;
+  const left = Object.keys(SECTIONS).filter(s => !state.sub[s]).map(s => SEC_NAME[s]);
+  let body = left.length
+    ? `<p>Em <b>chưa nộp</b> phần: <b>${left.join(", ")}</b>. Phần chưa nộp sẽ được gửi kèm câu trả lời hiện tại, không có điểm.</p>`
+    : `<p>Em đã nộp đủ 3 phần. Bài làm và điểm sẽ được gửi tới email của cô.</p>`;
+  if (state.sentAt) body += `<p class="muted">Em đã gửi một lần lúc ${esc(state.sentAt)}. Gửi lại sẽ tạo thêm một email mới.</p>`;
+  modal(left.length ? "Vẫn gửi bài cho cô?" : "Gửi bài cho cô?", body, sendReport);
+};
+async function sendReport(){
+  const btn = $("#sendBtn"), label = btn.textContent;
+  btn.disabled = true; btn.textContent = "Đang gửi…";
+  const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), 20000);
+  const scores = Object.keys(SECTIONS).map(s => `${SEC_NAME[s].charAt(0)} ${secResult(s)}`).join(" · ");
+  const payload = {
+    _subject: `[IELTS U7] ${state.cand.trim()} – ${scores}`,
+    _template: "table",
+    _captcha: "false",
+    "Họ tên": state.cand.trim(),
+    "Thời gian nộp": stamp(new Date()),
+    "Listening": secResult("listening"),
+    "Vocabulary": secResult("practice"),
+    "Reading": secResult("reading"),
+    "Từ vựng đã thuộc": knownTxt(),
+    "Chi tiết Listening": sectionDetail("listening"),
+    "Chi tiết Vocabulary": sectionDetail("practice"),
+    "Chi tiết Reading": sectionDetail("reading")
+  };
+  try {
+    const res = await fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: {"Content-Type":"application/json", "Accept":"application/json"},
+      body: JSON.stringify(payload),
+      signal: ctrl.signal
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || String(data.success) !== "true") throw new Error(data.message || ("HTTP " + res.status));
+    state.sentAt = stamp(new Date()); save(); sentNote();
+    modal("Đã gửi bài thành công!", `<p>Bài làm của <b>${esc(state.cand)}</b> đã được gửi tới email của cô.</p><p class="muted">${esc(scores)}</p>`, null);
+    $("#mCancel").style.display = "none";
+  } catch (err) {
+    const why = err.name === "AbortError" ? "Mạng chậm, quá thời gian chờ." : esc(err.message || "Lỗi kết nối.");
+    modal("Chưa gửi được bài", `<p>Có lỗi khi gửi: <i>${why}</i></p><p>Em thử lại sau ít phút, hoặc nhấn <b>Đồng ý</b> để copy bài làm rồi gửi cho cô qua tin nhắn.</p>`, copyReport);
+  } finally {
+    clearTimeout(timer); btn.disabled = false; btn.textContent = label;
+  }
+}
+sentNote();
+function fallbackCopy(text, cb){
+  const ta = document.createElement("textarea"); ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand("copy"); cb(); } catch(e) { toast("Không copy được, em hãy chụp màn hình gửi cô."); }
+  ta.remove();
+}
+$("#resetBtn").onclick = () => modal("Làm lại từ đầu?", "<p>Toàn bộ câu trả lời và kết quả trên máy này sẽ bị xóa. Danh sách từ “Đã thuộc” vẫn được giữ.</p>", () => {
+  const known = state.known; state = {cand: state.cand, ans:{}, sub:{}, known, tab:"listening"}; save(); location.reload();
+});
+
+/* =========================== INIT =========================== */
+renderVocab();
+restore();
+progress();
+Object.keys(SECTIONS).forEach(sec => {
+  if (state.sub[sec] || TEACHER) reveal(sec); else renderKey(sec, false);
+});
+if (TEACHER) { $("#teacherBanner").hidden = false; unlockTranscript(); }
+summary();
+openTab(state.tab || "vocab");
+})();
+</script>
+</body>
+</html>
